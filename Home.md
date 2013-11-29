@@ -43,7 +43,7 @@ Urho3D (http://urho3d.googlecode.com) is a lightweight, cross-platform rendering
 
 For getting started, see:
 
-* Building Urho3D 
+* [Building Urho3D](Building-Urho3D)
 * Running Urho3D player application 
 * Using Urho3D as external library 
 * Examples 
