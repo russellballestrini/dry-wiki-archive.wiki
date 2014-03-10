@@ -11,7 +11,7 @@ Be the first to contribute the guides or tutorials here.
 # Reference
 
 # Resources
-* [Urho Source](https://github.com/urho3d/Urho3D)
+* [Urho3D Source](https://github.com/urho3d/Urho3D)
 
 # External
 ### Related Projects
@@ -21,21 +21,20 @@ Be the first to contribute the guides or tutorials here.
 
 # Utils
 ### General
-* [About Urho](http://urho3d.github.io/about.html)
+* [About Urho3D](http://urho3d.github.io/about.html)
 * [Documentation](http://urho3d.github.io/documentation/index.html)
-
 * [Website](http://urho3d.github.io/)
 * [Forums](http://urho3d.prophpbb.com/)
 
 ### Releases
 * [All Releases](http://sourceforge.net/projects/urho3d/files/Urho3D/)
-* [Urho - 1.31](http://sourceforge.net/projects/urho3d/files/Urho3D/1.31/)
-* [Urho - 1.3](http://sourceforge.net/projects/urho3d/files/Urho3D/1.3/)
-* [Urho - 1.31 - Only Source](https://github.com/urho3d/Urho3D/releases/tag/1.31)
-* [Urho - 1.3 - Only Source](https://github.com/urho3d/Urho3D/releases/tag/1.3)
+* [Urho3D - 1.31](http://sourceforge.net/projects/urho3d/files/Urho3D/1.31/)
+* [Urho3D - 1.3](http://sourceforge.net/projects/urho3d/files/Urho3D/1.3/)
+* [Urho3D - 1.31 - Only Source](https://github.com/urho3d/Urho3D/releases/tag/1.31)
+* [Urho3D - 1.3 - Only Source](https://github.com/urho3d/Urho3D/releases/tag/1.3)
 
 ### Changelog
-* [Urho Readme](https://github.com/urho3d/Urho3D/blob/master/Readme.txt)
+* [Urho3D Readme](https://github.com/urho3d/Urho3D/blob/master/Readme.txt)
 
 ### Licenses
-* [Urho License](https://github.com/urho3d/Urho3D/blob/master/License.txt)
+* [Urho3D License](https://github.com/urho3d/Urho3D/blob/master/License.txt)
