@@ -6,8 +6,22 @@ Be the first to contribute the guides or tutorials here.
 
 # Tutorials
 ### Build
+* [Build Urho3D](http://urho3d.github.io/documentation/a00001.html)
+* [Urho3D Player](http://urho3d.github.io/documentation/a00002.html)
+* [Configuring CodeLite for editing *.as scripts](http://urho3d.prophpbb.com/topic45.html) - By alexrass
+
 ### Basic
+* [Rotating character's head](http://urho3d.prophpbb.com/topic6.html) - By Mike
+* [Double side rendering & Using materials list](http://urho3d.prophpbb.com/topic19.html) - By Mike
+* [Water reflection script](http://urho3d.prophpbb.com/topic39.html) - By szamq
+* [Flickering light script](http://urho3d.prophpbb.com/topic41.html) - By szamq
+* [Simple Splash screen](http://urho3d.prophpbb.com/topic108.html) - By Mike
+
 ### Advanced
+* [Managing Game State](http://urho3d.prophpbb.com/topic43.html) - By carlomaker
+* [Fade Effect](http://urho3d.prophpbb.com/topic40.html) - By globus
+* [Makehuman with Urho3d](http://urho3d.prophpbb.com/topic99.html) - By szamq
+
 # Reference
 
 # Resources
@@ -38,3 +52,5 @@ Be the first to contribute the guides or tutorials here.
 
 ### Licenses
 * [Urho3D License](https://github.com/urho3d/Urho3D/blob/master/License.txt)
+
+(The links and tutorials are in no particular order)
