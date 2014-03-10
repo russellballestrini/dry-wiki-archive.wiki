@@ -27,6 +27,33 @@ Be the first to contribute the guides or tutorials here.
 # Resources
 * [Urho3D Source](https://github.com/urho3d/Urho3D)
 
+### External IDE/Editors Software
+* [Notepad++](http://notepad-plus-plus.org/) - (Open Source)
+* [Qt](http://qt-project.org/) - (Open Source)
+* [CodeLite](http://codelite.org/) - (Open Source)
+* [NetBeans](https://netbeans.org/) - (Open Source)
+* [Eclipse](https://www.eclipse.org/) - (Open Source)
+* [Visual Studio](http://www.visualstudio.com/)
+
+### External Editing Software 3D
+* [Blender](http://www.blender.org/) - (Open Source)
+* [Makehuman](http://www.makehuman.org/) - (Open Source)
+* [Sculptris](http://pixologic.com/sculptris/)
+
+### External Editing Software 2D
+* [Gimp](http://www.gimp.org/) - (Open Source)
+* [Inkscape](http://www.inkscape.org/) - (Open Source)
+* [Krita](http://krita.org/) - (Open Source)
+* [Paint.NET](http://www.getpaint.net/)
+
+### External Software Tools
+* [Cmake](http://www.cmake.org/) - (Open Source)
+* [Scons](http://www.scons.org/) - (Open Source)
+* [Winmerge](http://winmerge.org/) - (Open Source)
+* [Tortoisesvn](http://tortoisesvn.net/) - (Open Source)
+* [Git](http://git-scm.com/) - (Open Source)
+* [Dropbox](https://www.dropbox.com/)
+
 # External
 ### Related Projects
 * [Blender to Urho3D mesh exporter](https://github.com/reattiva/Urho3D-Blender)
