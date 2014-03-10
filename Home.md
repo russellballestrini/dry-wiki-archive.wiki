@@ -57,13 +57,13 @@ Be the first to contribute the guides or tutorials here.
 * [Git](http://git-scm.com/) - (Open Source)
 * [Dropbox](https://www.dropbox.com/)
 
-# External
+# Urho3D External
 ### Related Projects
 * [Blender to Urho3D mesh exporter](https://github.com/reattiva/Urho3D-Blender)
 * [Urho3D libRocket Integration](https://github.com/realrunner/urho3d-librocket)
 * [Urho3D Launcher](https://github.com/Hgdavidy/Urho3D_Launcher_Tools)
 
-# Utils
+# Urho3D Community & Resources
 ### General
 * [About Urho3D](http://urho3d.github.io/about.html)
 * [Documentation](http://urho3d.github.io/documentation/index.html)
