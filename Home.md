@@ -46,6 +46,9 @@ Be the first to contribute the guides or tutorials here.
 * [Krita](http://krita.org/) - (Open Source)
 * [Paint.NET](http://www.getpaint.net/)
 
+### External Editing Software Audio
+* [Audacity](http://audacity.sourceforge.net/) - (Open Source)
+
 ### External Software Tools
 * [Cmake](http://www.cmake.org/) - (Open Source)
 * [Scons](http://www.scons.org/) - (Open Source)
