@@ -6,7 +6,7 @@ Be the first to contribute the guides or tutorials here.
 
 ## Building the engine
 
-1. Linux
+1. [Linux](Building-the-engine:-Linux)
 2. Windows + MSVC
 
 ## Starting an Urho3D project
