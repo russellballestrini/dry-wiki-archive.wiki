@@ -12,4 +12,4 @@ Be the first to contribute the guides or tutorials here.
 ## Starting a project using Urho3D engine
 
 1. Linux
-2. Windows + MSVC
+2. Windows & MSVC
