@@ -1,4 +1,4 @@
-![](http://urho3d.github.io/assets/images/Urho3D_logo.jpg)
+![](http://urho3d.github.io/assets/images/logo-big.jpg)
 
 # Introduction
 Welcome to the **Urho3D** wiki!  
