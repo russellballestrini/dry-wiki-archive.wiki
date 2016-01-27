@@ -3,3 +3,13 @@
 # Introduction
 Welcome to the **Urho3D** wiki!  
 Be the first to contribute the guides or tutorials here.
+
+## Building the engine
+
+1. Linux
+2. Windows + MSVC
+
+## Starting an Urho3D project
+
+1. Linux
+2. Windows + MSVC
