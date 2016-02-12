@@ -4,6 +4,8 @@
 Welcome to the **Urho3D** wiki!  
 Be the first to contribute the guides or tutorials here.
 
+[Wishlist/Ideas] Put stuff you would like to see here!
+
 ## Building Urho3D engine
 
 1. [Linux](https://github.com/urho3d/Urho3D/wiki/Building-Urho3D:-Linux)
@@ -13,3 +15,8 @@ Be the first to contribute the guides or tutorials here.
 
 1. Linux
 2. Windows & MSVC
+
+## Tutorials
+
+## HowTos
+
