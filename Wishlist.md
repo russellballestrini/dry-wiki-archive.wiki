@@ -1,0 +1,15 @@
+# Wishlist and Ideas regarding this Wiki
+
+Extend this list with stuff you would like to see in this wiki.
+
+* How to manually draw stuff on a texture/image?
+* How to fix a fast object not colliding with things?
+* How to change screen settings like the resolution during runtime (can http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_engine.html#af82be0f03d17d14c7a47e3d7c9ccdf31 be used?)
+* How to interact with 3D objects with the mouse cursor?
+* How to do grass (on terrain) and stuff like trees with good performance? Wind effects?
+* How to do an effect for the screen? (like blurring the image or a night vision effect)
+* How to do 3D fog or clouds? Can there be a shader that uses the thickness of an object at that "pixel trace path" to give the color a strength?
+* How to manipulate the terrain heightmap and splatting in a fast way during run time? Like an explosion making a crater or building a road or building area while leveling terrain.
+* How to do cloth or hair that is kinda physics based? (maybe without collision)
+* How to make things destructable or deformable? Like slicing a wooden pole or deform a tin can.
+* How to make a rope or fishing line that collides with stuff and connects things?
