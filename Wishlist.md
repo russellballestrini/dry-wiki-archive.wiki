@@ -13,3 +13,4 @@ Extend this list with stuff you would like to see in this wiki.
 * How to do cloth or hair that is kinda physics based? (maybe without collision)
 * How to make things destructable or deformable? Like slicing a wooden pole or deforming a tin can when it collides.
 * How to make a rope or fishing line that collides with stuff and connects things?
+* How to make a mirror or a portal like in "Portal"?
