@@ -4,7 +4,7 @@
 Welcome to the **Urho3D** wiki!  
 Be the first to contribute the guides or tutorials here.
 
-[Wishlist/Ideas] Put stuff you would like to see here!
+[Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!
 
 ## Building Urho3D engine
 
