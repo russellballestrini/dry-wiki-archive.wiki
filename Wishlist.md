@@ -11,5 +11,5 @@ Extend this list with stuff you would like to see in this wiki.
 * How to do 3D fog or clouds? Can there be a shader that uses the thickness of an object at that "pixel trace path" to give the color a strength?
 * How to manipulate the terrain heightmap and splatting in a fast way during run time? Like an explosion making a crater or building a road or building area while leveling terrain.
 * How to do cloth or hair that is kinda physics based? (maybe without collision)
-* How to make things destructable or deformable? Like slicing a wooden pole or deform a tin can.
+* How to make things destructable or deformable? Like slicing a wooden pole or deforming a tin can when it collides.
 * How to make a rope or fishing line that collides with stuff and connects things?
