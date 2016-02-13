@@ -1,6 +1,7 @@
 # Wishlist and Ideas regarding this Wiki
 
 Extend this list with stuff you would like to see in this wiki.
+If you know how to do any of those or have other ideas, start writing about it. Even if you only have some rough ideas that may work.
 
 * How to manually draw stuff on a texture/image?
 * How to fix a fast object not colliding with things?
