@@ -5,7 +5,7 @@ If you know how to do any of those or have other ideas, start writing about it. 
 
 * How to manually draw stuff on a texture/image?
 * How to fix a fast object not colliding with things?
-* How to change screen settings like the resolution during runtime (can http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_engine.html#af82be0f03d17d14c7a47e3d7c9ccdf31 be used?)
+* How to change screen settings like the resolution during runtime? (Graphics has a SetMode function for that) How to get available options like screen resolutions?
 * How to interact with 3D objects with the mouse cursor?
 * How to do grass (on terrain) and stuff like trees with good performance? Wind effects?
 * How to do an effect for the screen? (like blurring the image or a night vision effect)
