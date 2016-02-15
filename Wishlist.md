@@ -15,3 +15,4 @@ If you know how to do any of those or have other ideas, start writing about it. 
 * How to make things destructable or deformable? Like slicing a wooden pole or deforming a tin can when it collides.
 * How to make a rope or fishing line that collides with stuff and connects things?
 * How to make a mirror or a portal like in "Portal"?
+* How to load a resource asynchronously and do stuff when it is loaded? Like loading a NPC model and set it up when it is loaded.
