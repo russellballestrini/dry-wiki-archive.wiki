@@ -1,0 +1,6 @@
+# Libraries
+
+Libraries that extend Urho. It would generally be good to have images/videos and a "simple" tutorial on how to use every library.
+
+* ProcSky [http://urho3d.prophpbb.com/topic1207.html](http://urho3d.prophpbb.com/topic1207.html): A day-night-sky system
+* libRocket [https://github.com/SirNate0/libRocket-Urho3D](https://github.com/SirNate0/libRocket-Urho3D): HTML&CSS inside Urho3D
