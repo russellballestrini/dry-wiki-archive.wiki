@@ -4,8 +4,8 @@
 Welcome to the **Urho3D** wiki!  
 Be the first to contribute the guides or tutorials here.
 
-[Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!
-[Libraries](Libraries) that extend Urho3D.
+[Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!  
+[Libraries](Libraries) that extend Urho3D.  
 
 ## Building Urho3D engine
 
