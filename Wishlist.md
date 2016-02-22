@@ -17,3 +17,4 @@ If you know how to do any of those or have other ideas, start writing about it. 
 * How to make a mirror or a portal like in "Portal"?
 * How to load a resource asynchronously and do stuff when it is loaded? Like loading a NPC model and set it up when it is loaded.
 * How to use 3d/volumetric textures and how do they work?
+* How to create and use functions that run in a separate thread and not in the main thread ?
