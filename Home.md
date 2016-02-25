@@ -7,15 +7,7 @@ Be the first to contribute the guides or tutorials here.
 [Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!  
 [Libraries](Libraries) that extend Urho3D.  
 
-## Building Urho3D engine
-
-1. [Linux](https://github.com/urho3d/Urho3D/wiki/Building-Urho3D:-Linux)
-2. [Windows & MSVC](https://github.com/urho3d/Urho3D/wiki/Building-Urho3D:-Windows-&-MSVC)
-
-## Starting a project using Urho3D engine
-
-1. Linux
-2. Windows & MSVC
+## Getting started
 
 ## Tutorials
 
