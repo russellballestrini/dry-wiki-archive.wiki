@@ -9,6 +9,8 @@ Be the first to contribute the guides or tutorials here.
 
 ## Getting started
 
+> This section is still under construction. Come back here again later.
+
 ## Tutorials
 
 ## HowTos
