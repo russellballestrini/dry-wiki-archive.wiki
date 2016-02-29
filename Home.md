@@ -15,8 +15,9 @@ Be the first to contribute the guides or tutorials here.
 
 ## HowTos
 
-[How to manually draw stuff on a texture/image?](How to manually draw stuff on a texture/image?)  
+[How to manually draw stuff on a texture/image?](Manually draw something on a texture/image)  
 [How to fix a fast object not colliding with things?](How to fix a fast object not colliding with things?)  
+[How to manually control bones](Manually controlling bones)
 
 ## References
 
