@@ -11,7 +11,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ## Getting started
 ### Linux
-To acquire the Urho3D source code you will need a program called Git. Also building Urho3D requires certain packages and you'll need an IDE to develop in. Running the following command in a terminal will install all that. Add or remove package names as you see fit.
+To acquire the Urho3D source code you are advised to use a program called Git. Also building Urho3D requires certain packages and you'll need an IDE to write your code in. In this example we're using QtCreator as an IDE on the assumption you will be writing C++ code. Run the following command in a terminal to install all that. Add or remove package names as you see fit.
 * On Debian-based platforms: ```sudo apt-get install libx11-dev libxrandr-dev libasound2-dev git cmake make qtcreator```
 * On RedHat: ```sudo yum install libX11-devel libXrandr-devel alsa-lib-devel git cmake make qtcreator```
 
