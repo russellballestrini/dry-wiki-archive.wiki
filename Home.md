@@ -11,7 +11,9 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ## Getting started
 ### Linux
-To acquire the Urho3D source code you are advised to use a program called Git. Also building Urho3D requires certain packages and you'll need an IDE to write your code in. In this example we're using QtCreator as an IDE on the assumption you will be writing C++ code. Run the following command in a terminal to install all that. Add or remove package names as you see fit.
+To acquire the Urho3D source code you are advised to use a program called Git. Also building Urho3D requires certain packages and you'll need an IDE to write your code in. In this example we're using QtCreator as an IDE on the assumption you will be writing C++ code.
+
+Run the following command in a terminal to install all that. Add or remove package names as you see fit.
 * On Debian-based platforms: ```sudo apt-get install libx11-dev libxrandr-dev libasound2-dev git cmake make qtcreator```
 * On RedHat: ```sudo yum install libX11-devel libXrandr-devel alsa-lib-devel git cmake make qtcreator```
 
@@ -22,7 +24,7 @@ Now you can clone Urho by navigating to the path you would like the Urho3D folde
 To build Urho3D type and run `cd Urho3D` then `cmake .` which should start a process ending with a line saying
 > -- Build files have been written to: ...
 
-If this is not the case, try to make sense of the error messages. Otherwise type `make`, hit enter and Urho3D should start compiling. For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.5/_building.html).
+Otherwise try to make sense of the error messages. If all went well type `make`, hit enter and Urho3D should start compiling. For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.5/_building.html).
 
 In the meantime we can set up our first project folder... [to be continued]
 
