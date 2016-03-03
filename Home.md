@@ -6,7 +6,11 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 [Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!  
 [Libraries](Libraries) that extend Urho3D.  
-## [Getting started in Linux](https://github.com/urho3d/Urho3D/wiki/Getting-started-in-Linux)
+## Getting started
+Pick your operating system:
+* [Linux](https://github.com/urho3d/Urho3D/wiki/Getting-started-in-Linux)
+* OS X
+* Windows
 
 ## Tutorials
 
