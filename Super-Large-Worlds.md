@@ -7,7 +7,7 @@ Basically they have dynamic clusters/chunks with a variable size to group close 
 
 I had a similar idea about realizing that with Urho3D (or other node based engines like Ogre), I haven't tested the idea yet though:
 
-The game world can be divided into chunks. Each chunk could have the same size to make calculations easier. For example 1km*1km(*1km) depending on what should be simulated, how big the view distance can be, ...  
+The game world can be divided into chunks. Each chunk could have the same size to make calculations easier. For example 1km x 1km (x 1km) depending on what should be simulated, how big the view distance can be, ...  
 If vertical chunk size/separation is needed depends on if the world is more 3D-ish like a space game or if everything is always "close" to a flat ground/plane. 
 
 Each chunk has its own scene node (Urho3D::Node) to group everything in there together. When the player moves through the world (he doesn't have to belong to a chunk scene node) the chunk he currently is in is moved to the 0-position of the world and other displayed chunks accordingly. So that with a chunk size of 1km x 1km the player is always between position 0,0,0 and 1000,1000,1000 if you let units equal to meters (or -500,-500,-500 and 500,500,500 if your chunks are centered or whatever).  
