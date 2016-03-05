@@ -3,7 +3,7 @@ To acquire the Urho3D source code you are advised to use a program called Git. A
 * On Debian-based platforms: ```sudo apt-get install libx11-dev libxrandr-dev libasound2-dev git cmake make```
 * On RedHat: ```sudo yum install libX11-devel libXrandr-devel alsa-lib-devel git cmake make```
 
-Now you can clone Urho by navigating to the path you would like the Urho3D folder to be in and running:
+Now you can clone Urho by navigating to the path you would like the Urho3D folder to be in and run:
 
 ```git clone https://github.com/urho3d/Urho3D```
 
