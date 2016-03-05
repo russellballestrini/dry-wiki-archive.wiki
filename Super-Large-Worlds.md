@@ -16,3 +16,5 @@ If there are important things going on like machines that should still do stuff 
 
 To handle chunk and object positions the chunk object could have its offset as an integer that would be multiplied by the chunk size to get the real world position. With a chunk size of 1km x 1km x 1km and 32-bit integers the possible world size would be 4,294,967,296,000 meters (to the power of three). With 64-bit integer it would be 18,446,744,073,709,551,616,000 meters, that are ~1,949,822,387 light years...  
 Using the world position should be avoided though. Instead the chunk offset + the position of the object inside the chunk should be used. Moving objects would logically dynamically change the parent chunk (and node if loaded) and their position relative to the chunk when moving across chunk borders.
+
+Voxel and terrain systems/engines do also use chunks to unload chunks for away or display them in lower detail. The chunk size of "Minecraft" for example is 16m x 16m (no idea about their chunk height though, the height values are 0m to 255m but I'm not sure if the chunks are vertically separated as well and are 16m x 16m x 16m or 16m x 256m x 16m).
