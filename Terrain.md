@@ -29,10 +29,11 @@ terrain->ApplyHeightMap();
 
 To edit the splatting map of a terrain:
 ```C++
-// sets 10x10 pixels under the camera to a relatively dark red (first splatting texture blended
-// a bit with the other two)
+// sets 10x10 pixels under the camera to a relatively dark red (first splatting
+// texture blended a bit with the other two)
 IntVector2 v=terrain->WorldToHeightMap(cameraNode_->GetWorldPosition());
-// TU_DIFFUSE is defined to be 0, as in "the first texture" which is the splatting map in the default terrain
+// TU_DIFFUSE is defined to be 0, as in "the first texture" which is the splatting
+// map in the default terrain
 Texture2D* t=(Texture2D*)terrain->GetMaterial()->GetTexture(TU_DIFFUSE);
 uint32_t c=Color(1,0.1,0.1).ToUInt();
 for(int x=-10;x<10;x++)
