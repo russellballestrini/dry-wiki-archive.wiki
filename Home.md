@@ -17,6 +17,9 @@ Pick your operating system:
 Skyboxes  
 Terrain  
 Physic  
+Materials  
+XML  
+Sound  
 
 ## HowTos
 
