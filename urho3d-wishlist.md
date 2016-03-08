@@ -4,16 +4,16 @@ Features and other ideas for Urho and/or libraries/modules for Urho. Often it's 
 
 ### efficient vegetation or similar geometry
 
-Ogre has [PagedGeometry](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=PagedGeometry+Engine)).
+Ogre has [PagedGeometry](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=PagedGeometry+Engine).
 
 ### weather system with a day night system, clouds and effects
 
 There's [ProcSky](http://urho3d.prophpbb.com/topic1207.html) for Urho.  
-Ogre has [SkyX](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=SkyX)). 
+Ogre has [SkyX](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=SkyX). 
 
 ### water with nice effects for over and under Water
 
-Ogre has [Hydrax](http://www.ogre3d.org/tikiwiki/Hydrax)).
+Ogre has [Hydrax](http://www.ogre3d.org/tikiwiki/Hydrax).
 
 ### voxel geometry
 
