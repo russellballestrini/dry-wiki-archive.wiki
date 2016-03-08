@@ -4,8 +4,10 @@
 Welcome to the **Urho3D** wiki!  
 This is the official community effort in an attempt to provide a solid, expanding knowledge base to get you started and keep you going with the Urho3D game engine. There is still a lot to be done so please share your wisdom.
 
-[Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see here!  
 [Libraries](Libraries) that extend Urho3D.  
+[Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see in this wiki here!  
+[Urho3D Wishlist](urho3d wishlist) Features and ideas for Urho and/or libraries/modules for Urho.  
+
 ## Getting started
 Pick your operating system:
 * [Linux](https://github.com/urho3d/Urho3D/wiki/Getting-started-in-Linux)
@@ -30,7 +32,7 @@ Sound
 [Manually controlling bones](How to manually control bones)  
 [Super Large Worlds](Super Large Worlds)  
 Post Processing Effects  
-Changing Engine Parameters before and while running  
+[Changing Engine Parameters before and while running](Engine Parameters)  
 Shipped Materials  
 
 ## References
