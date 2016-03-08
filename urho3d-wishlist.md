@@ -2,6 +2,8 @@
 
 Features and other ideas for Urho and/or libraries/modules for Urho. Often it's not easy to say if something should be an Urho feature or a separate library, so just put all things you would like in that direction here. Also add things you are working on and that are going to be or could be turned into an easily integratable library. Ideas on how to do such systems are welcome as well.   
 
+There could be separate pages if the sections get to long. Also demand lists like "I need X to be able to do Y, Z and W and currently there's nothing that fulfills that".
+
 ### efficient vegetation or similar geometry
 
 Ogre has [PagedGeometry](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=PagedGeometry+Engine).
@@ -22,5 +24,15 @@ Could be done with marching cubes to be smooth-ish. It could also be based on bl
 
 ### better and easier GUI system
 
-Urho has a GUI system but several people want/need a better one.
+Urho has a GUI system but several people want/need a better one.  
+Being worked on.
 
+### Physical Based Rendering (PBR)
+
+Being worked on it seems: http://urho3d.prophpbb.com/post10907.html  
+Status? How usable?
+
+### Encrypted Ressources
+
+There is a demand for some kind of ressource encryption: http://urho3d.prophpbb.com/topic1815.html  
+I think Ogre can use encrypted ZIP-archives to load ressources.
