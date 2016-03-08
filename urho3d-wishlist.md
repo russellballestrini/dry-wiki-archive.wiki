@@ -22,5 +22,5 @@ Could be done with marching cubes to be smooth-ish. It could also be based on bl
 
 ### better and easier GUI system
 
-Urho has a GUI system but several people need a better one.
+Urho has a GUI system but several people want/need a better one.
 
