@@ -30,7 +30,8 @@ Being worked on.
 ### Physical Based Rendering (PBR)
 
 Being worked on it seems: http://urho3d.prophpbb.com/post10907.html  
-Status? How usable?
+Works on DirectX 9 and 11 with both deferred and forward rendering, OpenGL/GLES only works on Forward rendering currently.
+Image Based Lighting also works on all render paths and Area Lights are in development.
 
 ### Encrypted Ressources
 
