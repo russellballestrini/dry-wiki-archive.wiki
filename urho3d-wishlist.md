@@ -36,6 +36,7 @@ Image Based Lighting also works on all render paths and Area Lights are in devel
 ### Screen Space Reflections (SSR)
 
 Could be used for reflective surfaces like mirror or any kind of reflective surface like metal, wet floor, water, ...  
+http://casual-effects.blogspot.de/2014/08/screen-space-ray-tracing.html  
 Paper: http://www.frostbite.com/2015/08/stochastic-screen-space-reflections/  
 Video: http://www.frostbite.com/wp-content/uploads/2015/08/Stochastic-Screen-Space-Reflections.mp4  
 
