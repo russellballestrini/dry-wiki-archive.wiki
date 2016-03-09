@@ -33,6 +33,12 @@ Being worked on it seems: http://urho3d.prophpbb.com/post10907.html
 Works on DirectX 9 and 11 with both deferred and forward rendering, OpenGL/GLES only works on Forward rendering currently.
 Image Based Lighting also works on all render paths and Area Lights are in development.
 
+### Screen Space Reflections (SSR)
+
+Could be used for reflective surfaces like mirror or any kind of reflective surface like metal, wet floor, water, ...  
+Paper: http://www.frostbite.com/2015/08/stochastic-screen-space-reflections/  
+Video: http://www.frostbite.com/wp-content/uploads/2015/08/Stochastic-Screen-Space-Reflections.mp4  
+
 ### Encrypted Ressources
 
 There is a demand for some kind of ressource encryption: http://urho3d.prophpbb.com/topic1815.html  
