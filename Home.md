@@ -16,14 +16,15 @@ Pick your operating system:
 
 ## Tutorials
 
-[First Project](First Project)
+[Setting up a Project](Setting up a Project)  
+[First Project](First Project)  
 
-Skyboxes  
+[Skyboxes](Skyboxes)  
 [Terrain](Terrain)  
-Physic  
 Materials  
-XML  
+Physic  
 Sound  
+XML  
 
 ## HowTos
 
