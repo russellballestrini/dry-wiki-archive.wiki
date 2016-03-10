@@ -16,7 +16,7 @@ Pick your operating system:
 
 ## Tutorials
 
-[Setting up a Project](Setting up a Project)  
+[Setting up a Project (CMake)](Setting up a Project (CMake))  
 [First Project](First Project)  
 
 [Skyboxes](Skyboxes)  
