@@ -15,16 +15,19 @@ Creating a terrain:
 Node* terrainNode=scene_->CreateChild("Terrain");   // create a node for the terrain
 terrainNode->SetPosition(Vector3(3.0f,-0.4f));      // and change its position
 terrain=terrainNode->CreateComponent<Terrain>();
-terrain->SetSpacing(Vector3(2,0.5,2));          // the spacing specifies the distance in world units
-                                                // between each heigtmap pixel (XZ) or height value (Y)
-terrain->SetSmoothing(true);                    // specifies if there should be interpolated vertices
-                                                // between heightmap pixels
+terrain->SetSpacing(Vector3(2,0.5,2));
+// the spacing specifies the distance in world units between each heigtmap pixel (XZ) or height value (Y)
+
+terrain->SetSmoothing(true);
+// the smoothing specifies if there should be interpolated vertices between heightmap pixels
+
 terrain->SetHeightMap(cache->GetResource<Image>("Textures/HeightMap.png"));
 terrain->SetMaterial(cache->GetResource<Material>("Materials/Terrain.xml"));
 terrain->SetCastShadows(true);
-terrain->SetOccluder(true);    // the heightmap system can automatically mark objects as invisible that are
-                               // behind parts of the terrain (like behind a mountain). This improves
-                               // the rendering performance.
+terrain->SetOccluder(true);
+// the heightmap system can automatically mark objects as invisible that are
+// behind parts of the terrain (like behind a mountain). This improves
+// the rendering performance and is called occluding.
 ```
 
 To edit a terrain the heightmap has to be changed, example:
