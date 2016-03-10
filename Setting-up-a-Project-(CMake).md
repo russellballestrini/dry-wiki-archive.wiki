@@ -4,14 +4,14 @@ This tries to be a shorter and easier version of http://urho3d.github.io/documen
 
 1.1. Copy those files and folders from Urho
 
-* CMake/
-* cmake_generic.bat (or .sh for non windows)
+* `CMake/`
+* `cmake_generic.bat` (or .sh for non windows)
 
-1.2. Copy one or more of the other "cmake_*.bat" (Windows) or "cmake_*.sh" (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy "cmake_codeblocks.bat" / "cmake_codeblocks.sh".
+1.2. Copy one or more of the other `cmake_*.bat` (Windows) or `cmake_*.sh` (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy `cmake_codeblocks.bat` / `cmake_codeblocks.sh`.
 
-1.3. Create a "bin" folder with a "CoreData" and a "Data" folder inside. You may want to copy both from Urho to get same basic materials.
+1.3. Create a `bin` folder with a `CoreData` and a `Data` folder inside. You may want to copy both from Urho to get same basic materials.
 
-1.4. Create a "CMakeLists.txt" and fill it with:
+1.4. Create a `CMakeLists.txt` and fill it with:
 
 ```
 # Set project name
@@ -30,7 +30,8 @@ if (COMMAND cmake_policy)
         cmake_policy (SET CMP0022 NEW)
     endif ()
     if (CMAKE_VERSION VERSION_GREATER 3.0.0 OR CMAKE_VERSION VERSION_EQUAL 3.0.0)
-        # Disallow use of the LOCATION target property - therefore we set to OLD as we still need it
+        # Disallow use of the LOCATION target property - therefore we set to OLD as
+        # we still need it
         cmake_policy (SET CMP0026 OLD)
         # MACOSX_RPATH is enabled by default
         cmake_policy (SET CMP0042 NEW)
@@ -62,13 +63,13 @@ Your folder could now look like:
 
 ![](http://vignette1.wikia.nocookie.net/urho3d/images/c/c5/Urho_new_project_prepare.JPG/revision/latest?cb=20151214014143)
 
-You have to use the same options you used to build Urho (unless unimportant one like "URHO3D_SAMPLES").
+You have to use the same options you used to build Urho (unless unimportant ones like "URHO3D_SAMPLES").
 
 **Option 2:** You can also use the CMake GUI:
 
 ![](http://vignette4.wikia.nocookie.net/urho3d/images/9/94/Urho_new_project_cmake_gui.JPG/revision/latest?cb=20151214014503)
 
-Note for Mac OS X and C++11 users: There is an issue with the default STL not fully supporting C++11. You need to switch the STL to libc++ with "-stdlib=libc++" like
+Note for Mac OS X and C++11 users: There is an issue with the default STL not fully supporting C++11. You need to switch the STL to libc++ with `-stdlib=libc++` like
 ```
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11 -stdlib=libc++")
 ```
