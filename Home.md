@@ -8,16 +8,17 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see in this wiki here!  
 [Urho3D Wishlist](urho3d wishlist) Features and ideas for Urho and/or libraries/modules for Urho.  
 
-## Getting started
-Pick your operating system:
-* [Linux](https://github.com/urho3d/Urho3D/wiki/Getting-started-in-Linux)
-* OS X
-* Windows
-
 ## Tutorials
 
-[Setting up a Project (CMake)](Setting up a Project (CMake))  
+### Getting started
+
+[Compiling Urho3D on Windows](Compiling Urho3D on Windows)  
+[Compiling Urho3D on Linux](Getting-started-in-Linux)  
+
+[Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))  
 [First Project](First Project)  
+
+### Topics
 
 [Skyboxes](Skyboxes)  
 [Terrain](Terrain)  
