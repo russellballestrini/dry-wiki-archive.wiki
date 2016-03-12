@@ -11,6 +11,3 @@ To build Urho3D type and run `cd Urho3D` then `cmake .` which should start a pro
 > -- Build files have been written to: ...
 
 Otherwise try to make sense of the error messages. If all went well type `make`, hit enter and Urho3D should start compiling. For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.5/_building.html).
-
-## Starting a new project
-In the meantime we can set up our first project...
