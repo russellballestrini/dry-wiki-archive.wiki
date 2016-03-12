@@ -1,4 +1,5 @@
-## Compiling Urho3D
+## Compiling Urho3D on GNU/Linux
+
 To acquire the Urho3D source code you are advised to use a program called Git. Also building Urho3D requires certain packages. Run the following command in a terminal to install these. Add or remove package names as you see fit.
 * On Debian-based platforms: ```sudo apt-get install libx11-dev libxrandr-dev libasound2-dev git cmake make```
 * On RedHat: ```sudo yum install libX11-devel libXrandr-devel alsa-lib-devel git cmake make```
