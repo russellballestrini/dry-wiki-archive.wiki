@@ -39,3 +39,7 @@ Shipped Materials
 ## References
 
 [Events](Events)
+
+## Links
+
+[irc://freenode.net/Urho3D](irc://freenode.net/urho3D) There's an unofficial IRC channel "urho3D" on the freenode server.  
