@@ -2,7 +2,8 @@
 
 [Under Construction]
 
-This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.5/_building.html.
+This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.5/_building.html.  
+Sometimes there are alternative methods to do something, those are marked with "Option 1: ... Option 2: ...".
 
 ### 1. Get the Urho3D Source
 
