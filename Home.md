@@ -12,7 +12,8 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Getting started
 
-[Compiling Urho3D on Windows](Compiling Urho3D on Windows)  
+[Compiling Urho3D on Windows with Visual Studio](Compiling Urho3D on Windows Visual Studio)  
+[Compiling Urho3D on Windows with MinGW](Compiling Urho3D on Windows)  
 [Compiling Urho3D on Linux](Getting-started-in-Linux)  
 
 [Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))  
