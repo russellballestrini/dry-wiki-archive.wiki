@@ -1,5 +1,3 @@
-# Setting up Urho3D on Windows with Visual Studio
-
 This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.5/_building.html.
 
 This was tested with:
