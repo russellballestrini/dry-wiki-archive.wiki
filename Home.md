@@ -23,6 +23,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 [Skyboxes](Skyboxes)  
 [Terrain](Terrain)  
+[DebugHud and Profiling](DebugHud and Profiling)
 Materials  
 Physic  
 Sound  
