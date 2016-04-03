@@ -4,4 +4,4 @@ Libraries that extend Urho. It would generally be good to have images/videos and
 
 * ProcSky [http://urho3d.prophpbb.com/topic1207.html](http://urho3d.prophpbb.com/topic1207.html): A day-night-sky system
 * libRocket [https://github.com/SirNate0/libRocket-Urho3D](https://github.com/SirNate0/libRocket-Urho3D): HTML&CSS inside Urho3D
-* Physical Based Rendering (PBR) [http://urho3d.prophpbb.com/post10907.html](http://urho3d.prophpbb.com/post10907.html), currently standalone branch but stays close to the mater branch.
+* Physical Based Rendering (PBR) [http://urho3d.prophpbb.com/post10907.html](http://urho3d.prophpbb.com/post10907.html), currently standalone branch but stays close to the master branch.
