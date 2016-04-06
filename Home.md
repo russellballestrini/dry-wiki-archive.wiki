@@ -15,6 +15,8 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Setting up Urho3D on Windows with Visual Studio](Setting up Urho3D on Windows with Visual Studio)  
 [Setting up Urho3D on Windows with MinGW](Compiling Urho3D on Windows)  
 [Setting up Urho3D on Linux](Getting-started-in-Linux)  
+[Setting up Urho3D on Android](http://urho3d.prophpbb.com/topic2026.html)
+
 
 [Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))  
 [First Project](First Project)  
