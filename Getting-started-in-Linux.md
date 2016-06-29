@@ -11,4 +11,6 @@ Now you can clone Urho by navigating to the path you would like the Urho3D folde
 To build Urho3D type and run `cd Urho3D` then `cmake .` which should start a process ending with a line saying
 > -- Build files have been written to: ...
 
-Otherwise try to make sense of the error messages. If all went well type `make`, hit enter and Urho3D should start compiling. For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.5/_building.html).
+If this is not the case, read the error messages, they may give you the required information to fix your problem.  
+If all went well type `make`, hit enter and Urho3D should start compiling.  
+For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.5/_building.html).
