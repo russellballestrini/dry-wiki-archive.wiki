@@ -3,7 +3,7 @@
 Bones of animated models can be controlled manually. This can for example be used to let a character look into a certain direction or into the camera or whatever.
 
 Example: controlling the flaps of an airplane.
-
+```c++
     // typically in a header:
     // keep a pointer to the node of the bone(s) (only the left flap is shown in
     // this example)
@@ -30,3 +30,4 @@ Example: controlling the flaps of an airplane.
     // specific angle:
     node_flap_l->SetRotation(Quaternion()); // reset the rotation
     node_flap_l->Yaw(flaps);                // yaw the bone
+```
