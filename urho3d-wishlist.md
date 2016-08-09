@@ -24,13 +24,16 @@ Could be done with marching cubes to be smooth-ish. It could also be based on bl
 
 ### better and easier GUI system
 
-Urho has a GUI system but several people want/need a better one.  
-Being worked on.
+Urho has a GUI subsystem but several people want/need a better one.
+There have been several third-party integrations in development or complete:
+imgui: http://urho3d.prophpbb.com/topic1895-10.html
+Nuklear: http://urho3d.prophpbb.com/topic2239.html
+Turbo Badger: http://urho3d.prophpbb.com/topic1413.html (2 source files)
 
 ### Physical Based Rendering (PBR)
 
-Being worked on it seems: http://urho3d.prophpbb.com/post10907.html  
-Works on all platforms.
+Now officially introduced in Urho3D 1.6; working on all platforms.
+Discussion thread: http://urho3d.prophpbb.com/post10907.html  
 
 ### Screen Space Reflections (SSR)
 
