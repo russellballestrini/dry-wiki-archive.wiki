@@ -27,9 +27,9 @@ Could be done with marching cubes to be smooth-ish. It could also be based on bl
 Urho has a GUI subsystem but several people want/need a better one.
 There have been several third-party integrations in development or complete:
 
-imgui: http://urho3d.prophpbb.com/topic1895-10.html
-Nuklear: http://urho3d.prophpbb.com/topic2239.html
-Turbo Badger: http://urho3d.prophpbb.com/topic1413.html (2 source files)
+* imgui: http://urho3d.prophpbb.com/topic1895-10.html
+* Nuklear: http://urho3d.prophpbb.com/topic2239.html
+* Turbo Badger: http://urho3d.prophpbb.com/topic1413.html (2 source files)
 
 ### Physical Based Rendering (PBR)
 
