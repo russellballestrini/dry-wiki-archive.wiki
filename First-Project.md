@@ -1,6 +1,6 @@
 # First Project
 
-This example expands the application framework example found on http://urho3d.github.io/documentation/1.5/_main_loop.html. Various things like model loading, camera movement, lights, a skybox and a GUI window with debug text have been added to get an overview of such basic things.
+This example expands the application framework example found on http://urho3d.github.io/documentation/1.6/_main_loop.html. Various things like model loading, camera movement, lights, a skybox and a GUI window with debug text have been added to get an overview of such basic things.
 
 ```C++
 #include <string>
@@ -241,7 +241,7 @@ public:
     {
         using namespace KeyDown;
         int key=eventData[P_KEY].GetInt();
-        if(key==KEY_ESC)
+        if(key==KEY_ESCAPE)
             engine_->Exit();
 
         if(key==KEY_TAB)    // toggle mouse cursor when pressing tab
