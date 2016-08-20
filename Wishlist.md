@@ -19,3 +19,5 @@ If you know how to do any of those or have other ideas, start writing about it. 
 * How to use 3d/volumetric textures and how do they work?
 * How to create and use functions that run in a separate thread and not in the main thread ?
 * How does the navigation mesh and crowd simulation work? [Sample](https://github.com/urho3d/Urho3D/tree/master/Source/Samples/15_Navigation)
+* Proper Game State guide (changing scene etc)
+* Drawing Text in 3D world
