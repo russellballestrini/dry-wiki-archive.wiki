@@ -2,6 +2,7 @@
 
 The event system in Urho3D works by subscribing functions to events like this:
 
+```c++
     class foobar : public Urho3D::Object
     {
     public:
@@ -26,7 +27,7 @@ The event system in Urho3D works by subscribing functions to events like this:
         ...
         URHO3D_OBJECT(foobar,Urho3D::Object)
     };
-
+```
 The different events and what their "eventData" contains is scattered across multiple files. Here are all the files and some of their events listed to get an overview. See the files themself for some more details, they are all in Urho's include folder.
 
 ### Core/CoreEvents.h
