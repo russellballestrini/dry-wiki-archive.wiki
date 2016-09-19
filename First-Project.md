@@ -1,5 +1,7 @@
 # First Project
 
+![](http://i.imgur.com/Kxspa6e.jpg)
+
 This example expands the application framework example found on http://urho3d.github.io/documentation/1.6/_main_loop.html. Various things like model loading, camera movement, lights, a skybox and a GUI window with debug text have been added to get an overview of such basic things.
 
 ```C++
