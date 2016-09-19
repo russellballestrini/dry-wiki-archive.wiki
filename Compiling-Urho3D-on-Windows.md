@@ -1,15 +1,16 @@
 # Compiling Urho3D on Windows with MinGW and Code::Blocks
 
-[UNDER CONSTRUCTION]
-
 This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.6/_building.html.  
 Sometimes there are alternative methods to do something, those are marked with "Option 1: ... Option 2: ...".
 
-This was tested with Urho 1.6, CMake 3.6.2, Code::Blocks 16.01 and MinGW64 6.2.0  on a Windows 10 64bit.
+Since Urho 1.6 doesn't work on MinGW (https://github.com/urho3d/Urho3D/issues/1552) you have to get a newer version.  
+This guide used Urho Git version 13ed7bbbb6f4e0d1e7db6b13223835b86b582757:  
+https://github.com/urho3d/Urho3D/tree/13ed7bbbb6f4e0d1e7db6b13223835b86b582757  
+Other software versions are: CMake 3.6.2, Code::Blocks 16.01 and MinGW64 6.2.0 on a Windows 10 64bit.
 
 ### 1. Get the Urho3D Source
 
-Option 1: Get the latest stable or one of the snapshots from https://sourceforge.net/projects/urho3d/files/Urho3D/.
+Option 1: Get the latest stable (not 1.6 if you are using MinGW) or one of the snapshots from https://sourceforge.net/projects/urho3d/files/Urho3D/.
 
 Option 2: Get the newest source code as a ZIP from https://github.com/urho3d/Urho3D  
 or directly via Git from https://github.com/urho3d/Urho3D.git.
@@ -23,8 +24,9 @@ If you want to build 64bit software you have to switch the architecture to x86_6
 
 ### 3. MinGW
 
-Direct link: https://sourceforge.net/projects/mingw-w64/files/latest/download  
-(The project website is https://mingw-w64.org/)
+Get and install MinGW: https://sourceforge.net/projects/mingw-w64/files/latest/download  
+(The project website is https://mingw-w64.org/)  
+This MinGW from the MinGW64 project works usually better and is easier to use as the one from the "normal" MinGW project.
 
 ### 4. Code::Blocks
 
@@ -75,10 +77,18 @@ This builds Urho with DirectX9 instead of OpenGL (default) and with the console 
 
 ### 5. Open the Urho3D project files and build.
 
-...
-[IMAGES]
+Go to the build folder, open the Code::Blocks project and build Urho3D:
+![](http://i.imgur.com/KVubi1Q.jpg)
+This can take a while (here 24 minutes).
+
+When it is done you can go to the bin folder and check out the samples:
+![](http://i.imgur.com/uqkMTLo.jpg)
 
 ### 6. Create a new system variable "URHO3D_HOME"
 
-[IMAGE]
-...
+If you want to use Urho3D in a project with the normal scripts, you have to create a new system variable that points to your build Urho:
+![](http://i.imgur.com/Z6NtI1b.jpg)
+This is quite similar to step 4.
+
+You can continue with creating your first project that uses Urh3D:
+[Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))   
