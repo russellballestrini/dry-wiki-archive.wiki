@@ -1,7 +1,8 @@
 # Compiling Urho3D on Windows with MinGW and Code::Blocks
 
 This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.6/_building.html.  
-Sometimes there are alternative methods to do something, those are marked with "Option 1: ... Option 2: ...".
+Sometimes there are alternative methods to do something, those are marked with  
+"Option 1: ... Option 2: ...".
 
 Since Urho 1.6 doesn't work on MinGW (https://github.com/urho3d/Urho3D/issues/1552) you have to get a newer version.  
 This guide used Urho Git version 13ed7bbbb6f4e0d1e7db6b13223835b86b582757:  
@@ -20,6 +21,7 @@ or directly via Git from https://github.com/urho3d/Urho3D.git.
 Get and install CMake: https://cmake.org/download/  
 
 ![](http://i.imgur.com/8Czqxn0.jpg)
+
 If you want to build 64bit software you have to switch the architecture to x86_64 like I did here. If you want 32bit you can leave the default of i686.
 
 ### 3. MinGW
@@ -78,16 +80,21 @@ This builds Urho with DirectX9 instead of OpenGL (default) and with the console 
 ### 5. Open the Urho3D project files and build.
 
 Go to the build folder, open the Code::Blocks project and build Urho3D:
+
 ![](http://i.imgur.com/KVubi1Q.jpg)
+
 This can take a while (here 24 minutes).
 
 When it is done you can go to the bin folder and check out the samples:
+
 ![](http://i.imgur.com/uqkMTLo.jpg)
 
 ### 6. Create a new system variable "URHO3D_HOME"
 
 If you want to use Urho3D in a project with the normal scripts, you have to create a new system variable that points to your build Urho:
+
 ![](http://i.imgur.com/Z6NtI1b.jpg)
+
 This is quite similar to step 4.
 
 You can continue with creating your first project that uses Urh3D:
