@@ -7,7 +7,7 @@ Sometimes there are alternative methods to do something, those are marked with
 Since Urho 1.6 doesn't work on MinGW (https://github.com/urho3d/Urho3D/issues/1552) you have to get a newer version.  
 This guide used Urho Git version 13ed7bbbb6f4e0d1e7db6b13223835b86b582757:  
 https://github.com/urho3d/Urho3D/tree/13ed7bbbb6f4e0d1e7db6b13223835b86b582757  
-Other software versions are: CMake 3.6.2, Code::Blocks 16.01 and MinGW64 6.2.0 on a Windows 10 64bit.
+Other software versions used when making this guide were: CMake 3.6.2, Code::Blocks 16.01 and MinGW64 6.2.0 on a Windows 10 64bit.
 
 ### 1. Get the Urho3D Source
 
@@ -20,15 +20,15 @@ or directly via Git from https://github.com/urho3d/Urho3D.git.
 
 Get and install CMake: https://cmake.org/download/  
 
-![](http://i.imgur.com/8Czqxn0.jpg)
-
-If you want to build 64bit software you have to switch the architecture to x86_64 like I did here. If you want 32bit you can leave the default of i686.
-
 ### 3. MinGW
 
 Get and install MinGW: https://sourceforge.net/projects/mingw-w64/files/latest/download  
 (The project website is https://mingw-w64.org/)  
 This MinGW from the MinGW64 project works usually better and is easier to use as the one from the "normal" MinGW project.
+
+![](http://i.imgur.com/8Czqxn0.jpg)
+
+If you want to build 64bit software you have to switch the architecture to x86_64 like I did here. If you want 32bit you can leave the default of i686.
 
 ### 4. Code::Blocks
 
