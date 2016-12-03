@@ -24,7 +24,7 @@ Get and install CMake: https://cmake.org/download/
 
 Get and install MinGW: https://sourceforge.net/projects/mingw-w64/files/latest/download  
 (The project website is https://mingw-w64.org/)  
-This MinGW from the MinGW64 project works usually better and is easier to use as the one from the "normal" MinGW project.
+This MinGW from the MinGW64 project works usually better and is easier to use than the one from the "normal" MinGW project.
 
 ![](http://i.imgur.com/8Czqxn0.jpg)
 
