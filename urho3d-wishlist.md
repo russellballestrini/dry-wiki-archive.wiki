@@ -10,7 +10,8 @@ Ogre has [PagedGeometry](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=Page
 
 ### weather system with a day night system, clouds and effects
 
-There's [ProcSky](http://urho3d.prophpbb.com/topic1207.html) for Urho.  
+There's [ProcSky](http://discourse.urho3d.io/t/procsky/1168) for Urho (clouds not included).
+
 Ogre has [SkyX](http://www.ogre3d.org/tikiwiki/tiki-index.php?page=SkyX). 
 
 ### water with nice effects for over and under Water
@@ -27,14 +28,11 @@ Could be done with marching cubes to be smooth-ish. It could also be based on bl
 Urho has a GUI subsystem but several people want/need a better one.
 There have been several third-party integrations in development or complete:
 
-* imgui: http://urho3d.prophpbb.com/topic1895-10.html
-* Nuklear: http://urho3d.prophpbb.com/topic2239.html
-* Turbo Badger: http://urho3d.prophpbb.com/topic1413.html (2 source files)
-
-### Physical Based Rendering (PBR)
-
-Now officially introduced in Urho3D 1.6; working on all platforms.
-Discussion thread: http://urho3d.prophpbb.com/post10907.html  
+* [imgui](http://discourse.urho3d.io/t/external-imgui-integration/1815) (external integration)
+* [imgui](http://discourse.urho3d.io/t/imgui-integration/1610/25)
+* [Nuklear UI](http://discourse.urho3d.io/t/nuklear-ui-subsystem/2135)
+* [Turbo Badger UI](http://discourse.urho3d.io/t/turbo-badger-implementation/1364) (2 source files)
+* [Turbo Badger UI](http://discourse.urho3d.io/t/turbobadger-full-integration/1457)
 
 ### Screen Space Reflections (SSR)
 
@@ -45,5 +43,9 @@ Video: http://www.frostbite.com/wp-content/uploads/2015/08/Stochastic-Screen-Spa
 
 ### Encrypted Ressources
 
-There is a demand for some kind of ressource encryption: http://urho3d.prophpbb.com/topic1815.html  
+There is a demand for some kind of ressource encryption:
+http://discourse.urho3d.io/t/licensed-assets-protection/855/5
+
+http://discourse.urho3d.io/t/protecting-assets-as-license-requirement/1742
+
 I think Ogre can use encrypted ZIP-archives to load ressources.
