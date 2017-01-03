@@ -41,6 +41,7 @@ Post Processing Effects (TODO)
 [Changing Engine Parameters before and while running](Engine Parameters)  
 Shipped Materials (TODO)  
 [Texture Animation and Texture Atlases via UV changes](Texture Animation and Texture Atlases via UV changes)  
+[Inverse Kinematics](Inverse Kinematics)  
 
 ## Bindings
 
@@ -49,3 +50,4 @@ C#: https://github.com/xamarin/urho
 ## Links
 
 [irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3D" on the freenode server.  
+[http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
