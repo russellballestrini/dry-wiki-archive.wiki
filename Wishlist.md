@@ -21,3 +21,4 @@ If you know how to do any of those or have other ideas, start writing about it. 
 * How does the navigation mesh and crowd simulation work? [Sample](https://github.com/urho3d/Urho3D/tree/master/Source/Samples/15_Navigation)
 * Proper Game State guide (changing scene etc)
 * Drawing Text in 3D world
+* Drawing 2D sprites in the right order http://discourse.urho3d.io/t/tiled-map-editor-layers-sorting/2379  
