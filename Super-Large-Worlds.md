@@ -1,6 +1,7 @@
 # Super Large Worlds
 
-Practically infinite worlds with chunks.
+About practically infinite worlds with chunks.  
+There's also a forum topic about this: http://discourse.urho3d.io/t/question-super-large-worlds/1870
 
 The game "Space Engineers" had [an Update](http://www.spaceengineerswiki.com/Update_01.062) that added practically infinite huge procedural generated worlds and they wrote about how they did that: http://blog.marekrosa.org/2014/12/space-engineers-super-large-worlds_17.html  
 Basically they have dynamic clusters/chunks with a variable size to group close things together and calculate physics with the cluster center as the world center to avoid floating point issues with stuff far away from the 0-position (world center).
