@@ -15,7 +15,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Setting up Urho3D on Windows with Visual Studio](Setting up Urho3D on Windows with Visual Studio)  
 [Setting up Urho3D on Windows with MinGW](Compiling Urho3D on Windows)  
 [Setting up Urho3D on Linux](Getting-started-in-Linux)  
-[Setting up Urho3D on Android](http://discourse.urho3d.io/t/howto-urho3d-android-setup-on-win7/1938)
+Setting up Urho3D on Android (TODO) currently only in the forum: http://discourse.urho3d.io/t/howto-urho3d-android-setup-on-win7/1938)
 [Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))  
 [First Project](First Project)  
 
@@ -25,27 +25,24 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Terrain](Terrain)  
 [DebugHud and Profiling](DebugHud and Profiling)  
 [Materials](Materials)  
-Physic  
-Sound  
-XML  
+[Events](Events)  
+Physic (TODO)  
+Sound (TODO)  
+XML (TODO)  
 
 ## HowTos
 
 [Manually draw something on a texture/image](How to manually draw stuff on a texture/image?)  
 [How to fix a fast object not colliding with things?](How to fix a fast object not colliding with things?)  
 [Manually controlling bones](How to manually control bones)  
-[Super Large Worlds](http://discourse.urho3d.io/t/question-super-large-worlds/1870)  
-Post Processing Effects
+[Super Large Worlds](Super Large Worlds) see also: http://discourse.urho3d.io/t/question-super-large-worlds/1870  
+Post Processing Effects (TODO)  
 [Changing Engine Parameters before and while running](Engine Parameters)  
-Shipped Materials  
-
-## References
-
-[Events](Events)
+Shipped Materials (TODO)  
 
 ## Bindings
 
-* [C#] - https://github.com/xamarin/urho
+C#: https://github.com/xamarin/urho
 
 ## Links
 
