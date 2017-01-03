@@ -39,6 +39,7 @@ XML (TODO)
 Post Processing Effects (TODO)  
 [Changing Engine Parameters before and while running](Engine Parameters)  
 Shipped Materials (TODO)  
+[Texture Animation and Texture Atlases via UV changes](Texture Animation and Texture Atlases via UV changes)  
 
 ## Bindings
 
