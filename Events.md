@@ -3,30 +3,30 @@
 The event system in Urho3D works by subscribing functions to events like this:
 
 ```c++
-    class foobar : public Urho3D::Object
+class foobar : public Urho3D::Object
+{
+public:
+    foobar(Urho3D::Context* context)
     {
-    public:
-        foobar(Urho3D::Context* context)
-        {
-            // subscribe to two events
-            SubscribeToEvent(Urho3D::E_TEXTINPUT,URHO3D_HANDLER(foobar,e_textinput));
-            SubscribeToEvent(Urho3D::E_SCREENMODE,URHO3D_HANDLER(foobar,e_resize));
-            ...
-        }
-        void e_textinput(Urho3D::StringHash eventType,Urho3D::VariantMap& eventData)
-        {
-            Urho3D::String character=eventData[Urho3D::TextInput::P_TEXT].GetString();
-            std::cout<<"UTF-8 entered: "<<character.CString()<<std::endl;
-        }
-        void e_resize(Urho3D::StringHash eventType,Urho3D::VariantMap& eventData)
-        {
-            int w=eventData[Urho3D::ScreenMode::P_WIDTH].GetInt();
-            int h=eventData[Urho3D::ScreenMode::P_HEIGHT].GetInt();
-            std::cout<<"new window size: "<<w<<" "<<h<<std::endl;
-        }
+        // subscribe to two events
+        SubscribeToEvent(Urho3D::E_TEXTINPUT,URHO3D_HANDLER(foobar,e_textinput));
+        SubscribeToEvent(Urho3D::E_SCREENMODE,URHO3D_HANDLER(foobar,e_resize));
         ...
-        URHO3D_OBJECT(foobar,Urho3D::Object)
-    };
+    }
+    void e_textinput(Urho3D::StringHash eventType,Urho3D::VariantMap& eventData)
+    {
+        Urho3D::String character=eventData[Urho3D::TextInput::P_TEXT].GetString();
+        std::cout<<"UTF-8 entered: "<<character.CString()<<std::endl;
+    }
+    void e_resize(Urho3D::StringHash eventType,Urho3D::VariantMap& eventData)
+    {
+        int w=eventData[Urho3D::ScreenMode::P_WIDTH].GetInt();
+        int h=eventData[Urho3D::ScreenMode::P_HEIGHT].GetInt();
+        std::cout<<"new window size: "<<w<<" "<<h<<std::endl;
+    }
+    ...
+    URHO3D_OBJECT(foobar,Urho3D::Object)
+};
 ```
 The different events and what their "eventData" contains is scattered across multiple files. Here are all the files and some of their events listed to get an overview. See the files themself for some more details, they are all in Urho's include folder.
 
