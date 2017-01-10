@@ -44,7 +44,7 @@ Code::Blocks may be unable to find MinGW so it has to be set up manually:
 Start Code::Blocks and go to Settings->Compiler->"Toolchain executables".  
 Select your MinGW installation path and change the names for the "C compiler" and the "C++ compiler" to just gcc.exe and g++.exe (they are preceded by "mingw" by default). Save the settings with Ok and quit Code::Blocks.
 
-### 4. Change your PATH variable
+### 5. Change your PATH variable
 
 CMake needs this to find MinGW.
 
@@ -59,7 +59,7 @@ CMake needs this to find MinGW.
 7. Enter a ; and paste the path. (Entries in this list are seperated by semicolons.)
 8. Click Ok everywhere. 
 
-### 5. Build
+### 6. Build
 
 Extract Urho3D if it's in an archive.
 
@@ -77,7 +77,7 @@ You can also set build options for Urho when executing the script like in the im
 
 This builds Urho with DirectX9 instead of OpenGL (default) and with the console option (displays logging in a terminal when using the samples). See http://urho3d.github.io/documentation/1.6/_building.html for all options. 
 
-### 5. Open the Urho3D project files and build.
+### 7. Open the Urho3D project files and build.
 
 Go to the build folder, open the Code::Blocks project and build Urho3D:
 
@@ -89,7 +89,7 @@ When it is done you can go to the bin folder and check out the samples:
 
 ![](http://i.imgur.com/uqkMTLo.jpg)
 
-### 6. Create a new system variable "URHO3D_HOME"
+### 8. Create a new system variable "URHO3D_HOME"
 
 If you want to use Urho3D in a project with the normal scripts, you have to create a new system variable that points to your build Urho:
 
