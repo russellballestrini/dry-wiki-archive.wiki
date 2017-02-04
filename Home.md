@@ -43,6 +43,51 @@ Shipped Materials (TODO)
 [Texture Animation and Texture Atlases via UV changes](Texture Animation and Texture Atlases via UV changes)  
 [Inverse Kinematics](Inverse Kinematics)  
 
+## Forum Topics
+
+### General
+
+[A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
+[Character Controller](http://discourse.urho3d.io/t/character-controller/1468) - [FPS Controller by hdunderscore](https://github.com/hdunderscore/Urho3D-FPS-Controller)  
+[Oculus Rift support (renderer and input)](http://discourse.urho3d.io/t/oculus-rift-support-renderer-and-input/974)  
+[Shared library in project](http://discourse.urho3d.io/t/shared-library-in-project/486/2)  
+
+### Modeling
+
+[Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
+
+### Scenes
+
+[How to layer scenes](http://discourse.urho3d.io/t/how-to-layer-scenes/740)  
+[Managing large scenes](http://discourse.urho3d.io/t/managing-large-scenes/1346)  
+[SplashScreen full example](http://discourse.urho3d.io/t/splashscreen-full-example/1356)  
+[Background scene loading thread](http://discourse.urho3d.io/t/background-scene-loading-thread/1394)  
+[How to best generate an in-game hud](http://discourse.urho3d.io/t/how-to-best-generate-an-in-game-hud/1684)  
+[Vegetation in Urho3D](http://discourse.urho3d.io/t/vegetation-in-urho3d-how/850)  
+[Choosing collision masks/layers](http://discourse.urho3d.io/t/how-do-you-choose-collision-masks-layers-solved/957)  
+[Moire patterns and artifacts with directional lights](http://discourse.urho3d.io/t/moire-patterns-and-artifacts-with-directional-lights/1988)  
+[How to control render order](http://discourse.urho3d.io/t/how-to-control-render-order/1240)  
+[Curved text](http://discourse.urho3d.io/t/curved-text/2034)  
+[Way to getting depth texture in forward render path?](http://discourse.urho3d.io/t/way-to-getting-depth-texture-in-forward-render-path/1459)  
+[Loading prefabs](http://discourse.urho3d.io/t/loading-prefabs/1418)  
+
+### Materials/Shaders
+
+[Models dissolving like Doom 3](http://discourse.urho3d.io/t/models-dissolving-like-doom-3/1625)  
+[Outline v2](http://discourse.urho3d.io/t/outline-v2/1766)  
+[Soft Particles](http://discourse.urho3d.io/t/soft-particles/1548/7)  
+[Torchlight 2-ish occlusion ghosting](http://discourse.urho3d.io/t/torchlight-2-ish-occlusion-ghosting/109)  
+
+### Script
+
+[Configuring CodeLite for editing AS scripts](http://discourse.urho3d.io/t/configuring-codelite-for-editing-as-scripts/68)  
+[How do I make a script object in C++?](http://discourse.urho3d.io/t/how-do-i-make-a-script-object-in-c/97)  
+[Runtime-compiled C++ in Urho3D aka “Scripting in C++”](http://discourse.urho3d.io/t/runtime-compiled-c-in-urho3d-aka-scripting-in-c/318)  
+
+### UI
+
+[Render UI to texture](http://discourse.urho3d.io/t/render-ui-to-texture/2268)  
+
 ## Bindings
 
 C#: https://github.com/xamarin/urho
@@ -51,3 +96,4 @@ C#: https://github.com/xamarin/urho
 
 [irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3D" on the freenode server.  
 [http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
+(Free Terrain Editors)[http://discourse.urho3d.io/t/free-terrain-editors/1790)  
