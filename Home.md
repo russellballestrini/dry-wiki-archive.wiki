@@ -96,4 +96,4 @@ C#: https://github.com/xamarin/urho
 
 [irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3D" on the freenode server.  
 [http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
-(Free Terrain Editors)[http://discourse.urho3d.io/t/free-terrain-editors/1790)  
+[Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
