@@ -33,7 +33,7 @@ The different events and what their "eventData" contains is scattered across mul
 ### Core/CoreEvents.h
 
 E_BEGINFRAME  
-E_UPDATE            Usually used to do "normal" stuff each frame.
+E_UPDATE            Usually used to do "normal" stuff each frame.  
 E_POSTUPDATE  
 E_RENDERUPDATE  
 E_POSTRENDERUPDATE  
@@ -45,16 +45,18 @@ E_SOUNDFINISHED
 
 ### Database/DatabaseEvents.h
 
-E_DBCURSOR
+E_DBCURSOR  
 
 ### Engine/EngineEvents.h
 
-E_CONSOLECOMMAND
+E_CONSOLECOMMAND  
 
 ### Graphics/GraphicsEvents.h
 
 E_SCREENMODE   Screenmode change. Like a window resize or fullscreen toggle.
-E_WINDOWPOS
+E_WINDOWPOS  
+E_ENDRENDERING  Frame rendering ended; sent just before presenting; can follow up with your own draws (UI, for example)  
+E_ENDVIEWRENDER  Like E_ENDRENDERING, but sent for each viewport.  
 ... More view and device events.
 
 ### Input/InputEvents.h
@@ -65,60 +67,60 @@ E_MOUSEMOVE
 E_MOUSEWHEEL  
 E_KEYDOWN  
 E_KEYUP  
-E_TEXTINPUT This one is similar to E_KeyDown but designed for text input instead of "stupid" key presses. Has UTF-8 characters in P_TEXT.  
+E_TEXTINPUT Similar to E_KEYDOWN but designed for text input instead of "stupid" key presses. Has UTF-8 characters in P_TEXT.  
 ... More joystick, touch, gesture and other events.
 
 ### Navigation/NavigationEvents.h
 
-E_NAVIGATION_MESH_REBUILT
-E_NAVIGATION_OBSTACLE_ADDED
-E_NAVIGATION_OBSTACLE_REMOVED
-E_CROWD_AGENT_NODE_STATE_CHANGED
+E_NAVIGATION_MESH_REBUILT  
+E_NAVIGATION_OBSTACLE_ADDED  
+E_NAVIGATION_OBSTACLE_REMOVED  
+E_CROWD_AGENT_NODE_STATE_CHANGED  
 ... More navigation mesh and agent events.
 
 ### Network/NetworkEvents.h
 
-E_SERVERCONNECTED
-E_SERVERDISCONNECTED
-E_CLIENTCONNECTED
-E_CLIENTDISCONNECTED
-E_NETWORKMESSAGE
+E_SERVERCONNECTED  
+E_SERVERDISCONNECTED  
+E_CLIENTCONNECTED  
+E_CLIENTDISCONNECTED  
+E_NETWORKMESSAGE  
 ... 
 
 ### Physics/PhysicsEvents.h
 
-E_PHYSICSCOLLISIONSTART   Physics collision started
-E_PHYSICSCOLLISION        Physics collision ongoing
-E_PHYSICSCOLLISIONEND     Physics collision ended
+E_PHYSICSCOLLISIONSTART   Physics collision started  
+E_PHYSICSCOLLISION        Physics collision ongoing  
+E_PHYSICSCOLLISIONEND     Physics collision ended  
 ...
 
 ### Resource/ResourceEvents.h
 
-E_RESOURCEBACKGROUNDLOADED   Resource background loading finished
-E_RESOURCENOTFOUND
-E_LOADFAILED
+E_RESOURCEBACKGROUNDLOADED   Resource background loading finished  
+E_RESOURCENOTFOUND  
+E_LOADFAILED  
 ...
 
 ### Scene/SceneEvents.h
 
-E_NODEADDED
-E_NODEREMOVED
-E_COMPONENTADDED
-E_COMPONENTREMOVED
-E_ASYNCLOADFINISHED
+E_NODEADDED  
+E_NODEREMOVED  
+E_COMPONENTADDED  
+E_COMPONENTREMOVED  
+E_ASYNCLOADFINISHED  
 ...
 
 ### UI/UIEvents.h
 
-E_UIMOUSECLICK
-E_UIMOUSECLICKEND
-E_DRAGDROPFINISH
-E_FOCUSCHANGED
-E_PRESSED           UI button pressed
-E_UIDROPFILE        A file was drag-dropped into the application window. Includes also coordinates and UI element if applicable
+E_UIMOUSECLICK  
+E_UIMOUSECLICKEND  
+E_DRAGDROPFINISH  
+E_FOCUSCHANGED  
+E_PRESSED           UI button pressed  
+E_UIDROPFILE        A file was drag-dropped into the application window. Includes also coordinates and UI element if applicable  
 ...
 
 ### Urho2D/PhysicsEvents2D.h
 
-E_PHYSICSBEGINCONTACT2D
+E_PHYSICSBEGINCONTACT2D  
 E_PHYSICSENDCONTACT2D
