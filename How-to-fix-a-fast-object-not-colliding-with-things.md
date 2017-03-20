@@ -27,3 +27,8 @@ Example:
             body->SetPosition(pos_last);  // move the object back (could also be positioned at the ray hit)
     }
     pos_last=object_pos;
+
+## Also see
+https://urho3d.github.io/documentation/HEAD/_physics.html#Physics_Movement
+which describes an easily-applied solution using CCD.
+> To prevent tunneling of a fast moving rigid body through obstacles, continuous collision detection can be used.
