@@ -6,7 +6,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 [Libraries](Libraries) that extend Urho3D.  
 [Wishlist/Ideas](Wishlist/Ideas) Put stuff you would like to see in this wiki here!  
-[Urho3D Wishlist](urho3d wishlist) Features and ideas for Urho and/or libraries/modules for Urho.  
+[Urho3D Wishlist](urho3d-wishlist) Features and ideas for Urho and/or libraries/modules for Urho.  
 
 ## Tutorials
 
