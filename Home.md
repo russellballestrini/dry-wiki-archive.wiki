@@ -12,18 +12,18 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Getting started
 
-[Setting up Urho3D on Windows with Visual Studio](Setting up Urho3D on Windows with Visual Studio)  
-[Setting up Urho3D on Windows with MinGW](Compiling Urho3D on Windows)  
+[Setting up Urho3D on Windows with Visual Studio](Setting-up-Urho3D-on-Windows-with-Visual-Studio)  
+[Setting up Urho3D on Windows with MinGW](Compiling-Urho3D-on-Windows)  
 [Setting up Urho3D on Linux](Getting-started-in-Linux)  
-[Setting up Urho3D on Android](Setting up Urho3D on Android)  
-[Setting up an Urho3D Project (CMake)](Setting up a Project (CMake))  
-[First Project](First Project)  
+[Setting up Urho3D on Android](Setting-up-Urho3D-on-Android)  
+[Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
+[First Project](First-Project)  
 
 ### Topics
 
 [Skyboxes](Skyboxes)  
 [Terrain](Terrain)  
-[DebugHud and Profiling](DebugHud and Profiling)  
+[DebugHud and Profiling](DebugHud-and-Profiling)  
 [Materials](Materials)  
 [Events](Events)  
 Physic (TODO)  
@@ -32,16 +32,16 @@ XML (TODO)
 
 ## HowTos
 
-[Manually draw something on a texture/image](How to manually draw stuff on a texture/image?)  
-[How to fix a fast object not colliding with things?](How to fix a fast object not colliding with things?)  
-[Manually controlling bones](How to manually control bones)  
-[Mixing/Blending Animations](Mixing Animations)  
-[Super Large Worlds](Super Large Worlds)  
+[Manually draw something on a texture/image](How-to-manually-draw-stuff-on-a-texture/image?)  
+[How to fix a fast object not colliding with things?](How-to-fix-a-fast-object-not-colliding-with-things?)  
+[Manually controlling bones](How-to-manually-control-bones)  
+[Mixing/Blending Animations](Mixing-Animations)  
+[Super Large Worlds](Super-Large-Worlds)  
 Post Processing Effects (TODO)  
-[Changing Engine Parameters before and while running](Engine Parameters)  
+[Changing Engine Parameters before and while running](Engine-Parameters)  
 Shipped Materials (TODO)  
-[Texture Animation and Texture Atlases via UV changes](Texture Animation and Texture Atlases via UV changes)  
-[Inverse Kinematics](Inverse Kinematics)  
+[Texture Animation and Texture Atlases via UV changes](Texture-Animation-and-Texture-Atlases-via-UV-changes)  
+[Inverse Kinematics](Inverse-Kinematics)  
 
 ## Forum Topics
 
