@@ -55,6 +55,7 @@ Shipped Materials (TODO)
 ### Modeling
 
 [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
+[Mesh Generator](https://discourse.urho3d.io/t/a-mesh-generator/2361)
 
 ### Scenes
 
