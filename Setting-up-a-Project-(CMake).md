@@ -43,13 +43,15 @@ endif ()
 # Set CMake modules search path
 set (CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/CMake/Modules)
 # Include Urho3D Cmake common module
-include (Urho3D-CMake-common)
+include (UrhoCommon)
 # Define source files
 define_source_files ()
 # Setup target with resource copying
 setup_main_executable ()
 ```
 Replace SampleProject with your project name.
+
+Note that UrhoCommon used to be called "Urho3D-CMake-common".
 
 1.5. Create source files.
 
