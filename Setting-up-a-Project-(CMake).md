@@ -88,4 +88,4 @@ You can now open the created project file, add code and build it:
 ![](http://i.imgur.com/WDHt3js.jpg)
 
 You can find code for a simple project in the next tutorial:  
-[First Project](First Project)  
+[First Project](First-Project)  
