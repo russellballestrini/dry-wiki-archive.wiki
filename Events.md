@@ -121,10 +121,15 @@ The different events and what their "eventData" contains is scattered across mul
 
 ### Resource/ResourceEvents.h
 
-* E_RESOURCEBACKGROUNDLOADED   _Resource background loading finished_  
-* E_RESOURCENOTFOUND  
-* E_LOADFAILED  
-...
+* E_RELOADSTARTED _(Resource reloading started)_
+* E_RELOADFINISHED _(Resource reloading successfully finished)_
+* E_RELOADFAILED _(Resource reloading failed)_
+* E_FILECHANGED _(Tracked file changed in the resource directories)_
+* E_LOADFAILED _(Resource loading failed)_
+* E_RESOURCENOTFOUND _(Resource not found)_
+* E_UNKNOWNRESOURCETYPE _(Unknown resource type)_
+* E_RESOURCEBACKGROUNDLOADED _(Resource background loading finished)_
+* E_CHANGELANGUAGE _(Language changed)_
 
 ### Scene/SceneEvents.h
 
