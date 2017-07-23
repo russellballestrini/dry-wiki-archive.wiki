@@ -67,7 +67,7 @@ The different events and what their "eventData" contains is scattered across mul
 * E_MOUSEWHEEL  
 * E_KEYDOWN  
 * E_KEYUP  
-* E_TEXTINPUT _Similar to E_KEYDOWN but designed for text input instead of "stupid" key presses. Has UTF-8 characters in P_TEXT._ 
+* E_TEXTINPUT _(Similar to E_KEYDOWN but designed for text input instead of "stupid" key presses. Has UTF-8 characters in P_TEXT)_ 
 * E_JOYSTICKCONNECTED
 * E_JOYSTICKDISCONNECTED
 * E_JOYSTICKBUTTONDOWN
@@ -109,10 +109,15 @@ The different events and what their "eventData" contains is scattered across mul
 
 ### Physics/PhysicsEvents.h
 
-* E_PHYSICSCOLLISIONSTART   _Physics collision started_  
-* E_PHYSICSCOLLISION        _Physics collision ongoing_  
-* E_PHYSICSCOLLISIONEND     _Physics collision ended_  
-...
+* E_PHYSICSPRESTEP _(Physics world is about to be stepped)_
+* E_PHYSICSPOSTSTEP _(Physics world has been stepped)_
+* E_PHYSICSCOLLISIONSTART _(Physics collision started)_  
+* E_PHYSICSCOLLISION _(Physics collision ongoing)_
+* E_PHYSICSCOLLISIONEND _(Physics collision ended)_
+* E_NODECOLLISIONSTART _(Node's physics collision started)_
+* E_NODECOLLISION _(Node's physics collision ongoing)_
+* E_NODECOLLISIONEND _(Node's physics collision ended)_
+
 
 ### Resource/ResourceEvents.h
 
