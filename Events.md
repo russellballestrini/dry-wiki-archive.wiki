@@ -32,12 +32,12 @@ The different events and what their "eventData" contains is scattered across mul
 
 ### Core/CoreEvents.h
 
-* E_BEGINFRAME  
-* E_UPDATE            _Usually used to do "normal" stuff each frame._  
-* E_POSTUPDATE  
-* E_RENDERUPDATE  
-* E_POSTRENDERUPDATE  
-* E_ENDFRAME  
+* E_BEGINFRAME _(Start of frame event)_
+* E_UPDATE _(Logic update event, usually used to do "normal" stuff each frame)_
+* E_POSTUPDATE _(Logic post-update event)_
+* E_RENDERUPDATE _(Render update event)_
+* E_POSTRENDERUPDATE _(Post-render update event)_
+* E_ENDFRAME _(End frame event)_
 
 ### Audio/AudioEvents.h
 
