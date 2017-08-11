@@ -23,3 +23,4 @@ If you know how to do any of those or have other ideas, start writing about it. 
 * Drawing Text in 3D world
 * Drawing 2D sprites in the right order http://discourse.urho3d.io/t/tiled-map-editor-layers-sorting/2379
 * Can I unpack a package made with PackageTool? Yes, you can: https://github.com/morsm/UrhoPackageExtract  
+* Adding Vulkan support
