@@ -17,3 +17,7 @@ If all went well type `make`, hit enter and Urho3D should start compiling.
 For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.6/_building.html).
 
 After Urho3D has been compiled you can run it's samples - which should now be located in `Urho3D/bin/` - and use it as a library. The library file is created in the `Urho3D/lib/` folder.
+
+-----
+
+If you are using QtCreator as your IDE you can now create your first project in a few clicks using [these wizards](https://github.com/LucKeyProductions/QtCreatorUrho3DWizards).
