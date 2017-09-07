@@ -49,7 +49,7 @@ Shipped Materials (TODO)
 
 [A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
 [Character Controller](http://discourse.urho3d.io/t/character-controller/1468) - [FPS Controller by hdunderscore](https://github.com/hdunderscore/Urho3D-FPS-Controller)  
-[Client-side prediction subsystem]([Client-side prediction subsystem](https://discourse.urho3d.io/t/client-side-prediction-subsystem/941)
+[Client-side prediction subsystem]([Client-side prediction subsystem](https://discourse.urho3d.io/t/client-side-prediction-subsystem/941)  
 [Oculus Rift support (renderer and input)](http://discourse.urho3d.io/t/oculus-rift-support-renderer-and-input/974)  
 [Shared library in project](http://discourse.urho3d.io/t/shared-library-in-project/486/2)  
 
