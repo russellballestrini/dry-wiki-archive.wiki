@@ -26,6 +26,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 [DebugHud and Profiling](DebugHud-and-Profiling)  
 [Materials](Materials)  
 [Events](Events)  
+[3D sound source](Setting-up-a-3D-sound-source)  
 Physic (TODO)  
 Sound (TODO)  
 XML (TODO)  
