@@ -6,6 +6,7 @@ Such sound types are very useful if you want to add more realism to your 3D scen
 Basically speaking, you need to create two components:
 * a sound source
 * a listener
+
 Each component is created within its parent node. By this way, it inherits from its parent position.
 It becomes then possible to compute a sound attenuation depending on the distance between the sound source and the Listener.
 
