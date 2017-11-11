@@ -7,7 +7,7 @@ Basically speaking, you need to create two components:
 * a sound source
 * a listener
 
-Each component is created within its parent node. By this way, it inherits from its parent position.
+Each component is created within its own parent node so you first need to create nodes. By this way, each component inherits from its parent position.
 It becomes then possible to compute a sound attenuation depending on the distance between the sound source and the Listener.
 
 # Code example
