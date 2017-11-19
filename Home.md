@@ -56,6 +56,7 @@ Shipped Materials (TODO)
 
 ### Modeling
 
+[Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
 [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
 [Mesh Generator](https://discourse.urho3d.io/t/a-mesh-generator/2361)
 
@@ -78,6 +79,7 @@ Shipped Materials (TODO)
 [Loading prefabs](http://discourse.urho3d.io/t/loading-prefabs/1418)  
 
 ### Materials/Shaders
+
 [Basic Material Effects For Rendering](https://discourse.urho3d.io/t/basic-material-effects-for-rendering/2953)  
 [Models dissolving like Doom 3](http://discourse.urho3d.io/t/models-dissolving-like-doom-3/1625)  
 [Outline v2](http://discourse.urho3d.io/t/outline-v2/1766)  
