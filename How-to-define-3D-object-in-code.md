@@ -1,4 +1,4 @@
-If you refer to example, you may see that even simple planes are loaded from mdl files. This approach is quite simple, but it would not work if you are making a procedural levels. 
+If you refer to example, you may see that even simple planes are loaded from mdl files. This approach is quite simple, but it would not work if you are making a procedural levels. Generally a programmer should create a child of scene node; then create StaticModel component, define CustomGeometry object (may require some math, because normals should be calculated in program too); create model; assign it 
 
 ```C
 //create scene node
@@ -29,3 +29,4 @@ object->SetModel(model);
 ```
 
 Source: https://discourse.urho3d.io/t/runtime-geometry-creation/337/4
+There is more complex example of how to do it: https://github.com/urho3d/Urho3D/blob/master/Source/Samples/34_DynamicGeometry/DynamicGeometry.cpp (seek for pyramid shape generation)
