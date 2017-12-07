@@ -35,6 +35,7 @@ XML (TODO)
 
 [Manually draw something on a texture/image](How-to-manually-draw-stuff-on-a-texture/image?)  
 [How to fix a fast object not colliding with things?](How-to-fix-a-fast-object-not-colliding-with-things?)  
+[How to define 3D object in code](https://github.com/urho3d/Urho3D/wiki/How-to-define-3D-object-in-code)
 [Manually controlling bones](How-to-manually-control-bones)  
 [Mixing/Blending Animations](Mixing-Animations)  
 [Super Large Worlds](Super-Large-Worlds)  
