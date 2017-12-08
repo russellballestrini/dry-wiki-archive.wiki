@@ -40,6 +40,8 @@ An easier way is to create a CustomGeometry Component for Node (It is assumed im
         }
 ```
 
+Although this code is simpler than the code in example, but it would create less optimized unindexed geometry (the same vertices belonging to different triangles would be processed independently. [This is a common CG concept](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-9-vbo-indexing/) )
+
 ### Working with CustomGeometry
 
 Start with BeginGeometry, with a TRIANGLE_LIST parameter. One triangle is constructed over each of 3 points. Define each point with DefineVertex, which accepts coordinates in the 3d space of shape. Call DefineNormal to set a normal for this point: a vector (unit vector basically; if you calculate it manually then take some time to normalize it), which is perpendicular to the plane to which this point belongs. This vector should face outwards, defining a visible part of a plane. Call DefineTexCoord to point out which coordinates of your texture should correspond to this point. Also there is a SetColor routine which assigns a color to a point. End defining points with Commit() call.
