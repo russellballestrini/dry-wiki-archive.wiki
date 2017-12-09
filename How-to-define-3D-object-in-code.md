@@ -49,6 +49,7 @@ PODVector<VertexElement> elements;
 elements.Push(VertexElement(TYPE_VECTOR3, SEM_POSITION));
 elements.Push(VertexElement(TYPE_VECTOR3, SEM_NORMAL));
 ```
+After that it is possible to set up the texture coordinates.
 
 ### Working with CustomGeometry
 
