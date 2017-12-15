@@ -97,6 +97,7 @@ Shipped Materials (TODO)
 ### UI
 
 [Render UI to texture](http://discourse.urho3d.io/t/render-ui-to-texture/2268)  
+[Turbo Badger UI integration](http://discourse.urho3d.io/t/turbo-badger-implementation/1364)
 
 ## Bindings
 
