@@ -57,6 +57,7 @@ Shipped Materials (TODO)
 
 ### Modeling
 
+[Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812)  
 [Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
 [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
 [Mesh Generator](https://discourse.urho3d.io/t/a-mesh-generator/2361)
@@ -79,6 +80,7 @@ Shipped Materials (TODO)
 [Curved text](http://discourse.urho3d.io/t/curved-text/2034)  
 [Way to getting depth texture in forward render path?](http://discourse.urho3d.io/t/way-to-getting-depth-texture-in-forward-render-path/1459)  
 [Loading prefabs](http://discourse.urho3d.io/t/loading-prefabs/1418)  
+[Streaming Navigation Meshes](https://discourse.urho3d.io/t/streaming-of-navigation-meshes/3416)  
 
 ### Materials/Shaders
 
