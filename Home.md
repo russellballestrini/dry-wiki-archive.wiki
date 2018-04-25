@@ -49,11 +49,12 @@ Shipped Materials (TODO)
 
 ### General
 
-[Urho3D CodeBlocks Wizard](https://discourse.urho3d.io/t/urho3d-codeblocks-wizard/1379)
+[Urho3D CodeBlocks Wizard](https://discourse.urho3d.io/t/urho3d-codeblocks-wizard/1379)  
 [Client-side prediction subsystem](https://discourse.urho3d.io/t/client-side-prediction-subsystem/941)  
 [Character Controller](http://discourse.urho3d.io/t/character-controller/1468) - [FPS Controller by hdunderscore](https://github.com/hdunderscore/Urho3D-FPS-Controller)  
 [Oculus Rift support (renderer and input)](http://discourse.urho3d.io/t/oculus-rift-support-renderer-and-input/974)  
 [A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
+[Raycast, getting face information from](https://discourse.urho3d.io/t/how-can-i-get-the-face-info-from-a-raycast/4118)  
 
 ### Modeling
 
