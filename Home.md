@@ -18,6 +18,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Setting up Urho3D on Android](Setting-up-Urho3D-on-Android)  
 [Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
 [First Project](First-Project)  
+[Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer)  
 [Urho3D Empty Project](https://github.com/ArnisLielturks/Urho3D-Empty-Project) [[cf. Urho3D from scratch]](https://discourse.urho3d.io/t/urho3d-from-the-scratch/4335)  
 
 ### Topics
