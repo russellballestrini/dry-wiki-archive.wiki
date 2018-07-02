@@ -18,6 +18,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Setting up Urho3D on Android](Setting-up-Urho3D-on-Android)  
 [Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
 [First Project](First-Project)  
+[Urho3D Empty Project](https://github.com/ArnisLielturks/Urho3D-Empty-Project) [[cf. Urho3D from scratch]](https://discourse.urho3d.io/t/urho3d-from-the-scratch/4335)  
 
 ### Topics
 
@@ -108,6 +109,6 @@ C#: https://github.com/xamarin/urho
 
 ## Links
 
-[irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3D" on the freenode server.  
+[irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3d" on the freenode server.  
 [http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
 [Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
