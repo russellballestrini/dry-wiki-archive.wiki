@@ -64,6 +64,7 @@ Shipped Materials (TODO)
 [Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
 [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
 [Mesh Generator](https://discourse.urho3d.io/t/a-mesh-generator/2361)
+[SoftBody physics example](https://discourse.urho3d.io/t/bullets-softbody-physics-example/1319)  
 
 ### Scenes
 
