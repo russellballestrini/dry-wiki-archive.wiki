@@ -314,15 +314,15 @@ public:
         boxNode_->Rotate(Quaternion(8*timeStep,16*timeStep,0));
 
         Input* input=GetSubsystem<Input>();
-        if(input->GetQualifierDown(1))  // 1 is shift, 2 is ctrl, 4 is alt
+        if(input->GetKeyDown(KEY_SHIFT))
             MOVE_SPEED*=10;
-        if(input->GetKeyDown('W'))
+        if(input->GetKeyDown(KEY_W))
             cameraNode_->Translate(Vector3(0,0, 1)*MOVE_SPEED*timeStep);
-        if(input->GetKeyDown('S'))
+        if(input->GetKeyDown(KEY_S))
             cameraNode_->Translate(Vector3(0,0,-1)*MOVE_SPEED*timeStep);
-        if(input->GetKeyDown('A'))
+        if(input->GetKeyDown(KEY_A))
             cameraNode_->Translate(Vector3(-1,0,0)*MOVE_SPEED*timeStep);
-        if(input->GetKeyDown('D'))
+        if(input->GetKeyDown(KEY_D))
             cameraNode_->Translate(Vector3( 1,0,0)*MOVE_SPEED*timeStep);
 
         if(!GetSubsystem<Input>()->IsMouseVisible())
