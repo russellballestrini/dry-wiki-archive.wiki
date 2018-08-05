@@ -249,7 +249,6 @@ public:
         if(key==KEY_TAB)    // toggle mouse cursor when pressing tab
         {
             GetSubsystem<Input>()->SetMouseVisible(!GetSubsystem<Input>()->IsMouseVisible());
-            GetSubsystem<Input>()->SetMouseGrabbed(!GetSubsystem<Input>()->IsMouseGrabbed());
         }
     }
 
