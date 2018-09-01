@@ -20,7 +20,8 @@ This is the official community effort in an attempt to provide a solid, expandin
 [First Project](First-Project)  
 [Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer)  
 [Urho3D Empty Project](https://github.com/ArnisLielturks/Urho3D-Empty-Project) [[cf. Urho3D from scratch]](https://discourse.urho3d.io/t/urho3d-from-the-scratch/4335)  
-[Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox)  
+[Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox) 
+ 
 ### Topics
 
 [Skyboxes](Skyboxes)  
@@ -57,6 +58,7 @@ Shipped Materials (TODO)
 [Oculus Rift support (renderer and input)](http://discourse.urho3d.io/t/oculus-rift-support-renderer-and-input/974)  
 [A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
 [Raycast, getting face information from](https://discourse.urho3d.io/t/how-can-i-get-the-face-info-from-a-raycast/4118)  
+[NAT punchthrough tutorial](https://discourse.urho3d.io/t/nat-punchtrough-tutorial/4513)  
 
 ### Modeling
 
