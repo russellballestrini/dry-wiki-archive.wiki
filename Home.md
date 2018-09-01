@@ -59,6 +59,7 @@ Shipped Materials (TODO)
 [A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
 [Raycast, getting face information from](https://discourse.urho3d.io/t/how-can-i-get-the-face-info-from-a-raycast/4118)  
 [NAT punchthrough tutorial](https://discourse.urho3d.io/t/nat-punchtrough-tutorial/4513)  
+[Newton Dynamics Integration](https://discourse.urho3d.io/t/newton-dynamics-integration/1596)  
 
 ### Modeling
 
