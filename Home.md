@@ -47,6 +47,7 @@ Post Processing Effects (TODO)
 Shipped Materials (TODO)  
 [Texture Animation and Texture Atlases via UV changes](Texture-Animation-and-Texture-Atlases-via-UV-changes)  
 [Inverse Kinematics](Inverse-Kinematics)  
+[How to add component to UIElement](https://github.com/urho3d/Urho3D/wiki/How-to-add-component-to-UIElement)
 
 ## Forum Topics
 
