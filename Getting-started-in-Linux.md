@@ -16,7 +16,7 @@ If this is not the case, read the error messages, they may give you the required
 If all went well type `make`, hit enter and Urho3D should start compiling.  
 For more extensive information on the building process see the [documentation](http://urho3d.github.io/documentation/1.6/_building.html).
 
-After Urho3D has been compiled you can run it's samples - which should now be located in `Urho3D/bin/` - and use it as a library. The library file is created in the `Urho3D/lib/` folder.
+After Urho3D has been compiled you can run its samples - which should now be located in `Urho3D/bin/` - and use it as a library. The library file is created in the `Urho3D/lib/` folder.
 
 -----
 
