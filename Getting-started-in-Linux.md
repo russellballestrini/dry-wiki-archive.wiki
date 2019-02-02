@@ -20,4 +20,7 @@ After Urho3D has been compiled you can run its samples - which should now be loc
 
 -----
 
-If you are using QtCreator as your IDE you can now create your first project in a few clicks using [these wizards](https://gitlab.com/LucKeyProductions/QtCreatorUrho3DWizards).
+Depending on your IDE of choice you can now use one of the community-provided wizards below to create your first Urho3D project or continue reading on the wiki about how to create your [first project](https://github.com/urho3d/Urho3D/wiki/First-Project).  
+#### Project wizards
+- [QtCreator](https://gitlab.com/LucKeyProductions/QtCreatorUrho3DWizards)
+- [CodeBlocks](https://github.com/BlueMagnificent/Urho3D_CodeBlocks_Wizard)
