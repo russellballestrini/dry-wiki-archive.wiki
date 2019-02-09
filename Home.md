@@ -18,9 +18,9 @@ This is the official community effort in an attempt to provide a solid, expandin
 [Setting up Urho3D on Android](Setting-up-Urho3D-on-Android)  
 [Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
 [First Project](First-Project)  
-[Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer)  
-[Urho3D Empty Project](https://github.com/ArnisLielturks/Urho3D-Empty-Project) [[cf. Urho3D from scratch]](https://discourse.urho3d.io/t/urho3d-from-the-scratch/4335)  
-[Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox) 
+[Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox)  
+[Urho3D Project Template](https://github.com/ArnisLielturks/Urho3D-Project-Template) [[forum thread]](https://discourse.urho3d.io/t/new-project-template/4428)  
+[Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer) [[updated]](https://discourse.urho3d.io/t/can-urho-sample-platformer-be-updated-for-1-7/4148)  
  
 ### Topics
 
