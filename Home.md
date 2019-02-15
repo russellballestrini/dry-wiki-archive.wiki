@@ -63,7 +63,7 @@ Shipped Materials (TODO)
 [Newton Dynamics Integration](https://discourse.urho3d.io/t/newton-dynamics-integration/1596)  
 
 ### Modeling
-
+[Blender Simple Lightmap Export](https://discourse.urho3d.io/t/blender-simple-lightmap-export/3065)  
 [Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812)  
 [Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
 [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
