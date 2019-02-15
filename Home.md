@@ -73,6 +73,7 @@ Shipped Materials (TODO)
 
 ### Scenes
 
+[Prefab system](http://discourse.urho3d.io/t/loading-prefabs/1418)  
 [How to layer scenes](http://discourse.urho3d.io/t/how-to-layer-scenes/740)  
 [Managing large scenes](http://discourse.urho3d.io/t/managing-large-scenes/1346)  
 [SplashScreen full example](http://discourse.urho3d.io/t/splashscreen-full-example/1356)  
