@@ -33,6 +33,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 Physic (TODO)  
 Sound (TODO)  
 XML (TODO)  
+Shaders (TODO)
 
 ## HowTos
 
