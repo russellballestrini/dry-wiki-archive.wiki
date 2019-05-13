@@ -48,7 +48,8 @@ Post Processing Effects (TODO)
 Shipped Materials (TODO)  
 [Texture Animation and Texture Atlases via UV changes](Texture-Animation-and-Texture-Atlases-via-UV-changes)  
 [Inverse Kinematics](Inverse-Kinematics)  
-[How to add component to UIElement](https://github.com/urho3d/Urho3D/wiki/How-to-add-component-to-UIElement)
+[How to add component to UIElement](https://github.com/urho3d/Urho3D/wiki/How-to-add-component-to-UIElement)  
+[Import Mixamo 3D model to Urho3D (UrhoTournament)](https://github.com/fredakilla/UrhoTournament/wiki/Import-mixamo-3D-model-to-Urho3D)  
 
 ## Forum Topics
 
@@ -64,6 +65,7 @@ Shipped Materials (TODO)
 [Newton Dynamics Integration](https://discourse.urho3d.io/t/newton-dynamics-integration/1596)  
 
 ### Modeling
+
 [Blender Simple Lightmap Export](https://discourse.urho3d.io/t/blender-simple-lightmap-export/3065)  
 [Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812)  
 [Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
