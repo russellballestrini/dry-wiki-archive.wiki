@@ -1,9 +1,9 @@
 # How to manually draw stuff on a texture/image?
 
-There is a Urho3D::Image class whose pixel data can be directly accessed and manipulated:
-http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_image.html
+There is a Urho3D::Image class whose pixel data can be directly accessed and manipulated: http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_image.html
 
 Create a new image and give it the size 1024x1024 and four color channels (RGBA).
+```
     Urho3D::SharedPtr<Urho3D::Image> image=new Urho3D::Image(context);
     image->SetSize(1024,1024,4);
     
@@ -20,6 +20,7 @@ Create a new image and give it the size 1024x1024 and four color channels (RGBA)
 
     // A pointer to the end:
     uint32_t* data_end=data+image->width()*image->height();  
+```
 
 Since `data` is a pointer to a 4 byte "structure" it is automatically incremented in full 4 byte steps. `data++;` would increment it by 4 and `data+=width*height;` is actually incrementing it by `width*height*4` bytes.
 
@@ -53,7 +54,7 @@ To fill the texture with data we have two options:
 This Texture2D could be set to a material to use it in the 3D world: http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_material.html#a740b3f6f56769cb6e2414aedead579b4
 
 Or you can make a sprite to display it on the screen:
-
+```
     Urho3D::SharedPtr<Urho3D::Sprite> sprite=GetSubsystem<Urho3D::UI>()
         ->GetRoot()->CreateChild<Urho3D::Sprite>();
     sprite->SetTexture(texture);
@@ -61,5 +62,5 @@ Or you can make a sprite to display it on the screen:
     
     // it will use a binary alpha mask if the mode is not set to blend_alpha.
     sprite->SetBlendMode(Urho3D::BlendMode::BLEND_ALPHA);
-
+```
 See the samples or http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_sprite.html for more details.
