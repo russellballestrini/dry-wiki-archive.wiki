@@ -32,7 +32,7 @@ Each node, in order to be affected by `PhysicsWorld`, should have a `RigidBody` 
 	BoxCollision->SetShapeType(ShapeType::SHAPE_BOX);
 	BoxCollision->SetBox(Vector3::ONE);
 
-We created a node, added the component and set the up. The `SetMass()` takes a float as mass in kilograms. In this example, the mass of the box is 500 grams, which is pretty light. Heavier masses need bigger forces to move them. Setting a mass of 0 means no weight, and the Node becomes static.
+We created a node, added the component and set it up. The `SetMass()` takes a float as mass in kilograms. In this example, the mass of the box is 500 grams. Heavier masses need bigger forces to move them. Setting a mass of 0 means no weight, and the Node becomes static.
 
 # Launching things
 Making things fly is also easy, but basic vector math is needed to get it working. Changing the order of multiplication here would break the function!
