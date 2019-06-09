@@ -38,7 +38,7 @@ We created a node, added the component and set it up. The `SetMass()` takes a fl
 Making things fly is also easy, but basic vector math is needed to get it working. Changing the order of multiplication here would break the function!
 
 	void LaunchNode(Node* PhysNode) {
-		float LanchPower = 10.0f;
+		float LaunchPower = 10.0f;
 		RigidBody* NodeBody = PhysNode->GetComponent<RigidBody>();
 		if(NodeBody != nullptr)
 			Ball->SetLinearVelocity(PhysNode->GetRotation() * Vector3(0.0f, 0.25f, 1.0f) * LaunchPower);
