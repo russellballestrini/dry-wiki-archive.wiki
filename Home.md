@@ -112,7 +112,9 @@ Shipped Materials (TODO)
 ### UI
 
 [Render UI to texture](http://discourse.urho3d.io/t/render-ui-to-texture/2268)  
-[Turbo Badger UI integration](http://discourse.urho3d.io/t/turbo-badger-implementation/1364)  
+[Turbo Badger UI implementation](https://discourse.urho3d.io/t/turbo-badger-implementation/1364/16)  
+[Turbo Badger UI integration (Lumak)](https://discourse.urho3d.io/t/turbobadger-full-integration/1457) ; [supplemental update](https://discourse.urho3d.io/t/cef3-and-turbobadger-integration/4037)  
+[AUI (Atomic Game Engine + Turbo Badger)](https://discourse.urho3d.io/t/aui-the-ui-of-the-atomic-game-engine-in-urho3d/5152)  
 [Dear ImGui w/o steamrolling](https://discourse.urho3d.io/t/dear-imgui-w-o-steamrolling/3960)  
 
 ## Bindings
