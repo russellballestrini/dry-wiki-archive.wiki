@@ -63,6 +63,7 @@ Shipped Materials (TODO)
 [Raycast, getting face information from](https://discourse.urho3d.io/t/how-can-i-get-the-face-info-from-a-raycast/4118)  
 [NAT punchthrough tutorial](https://discourse.urho3d.io/t/nat-punchtrough-tutorial/4513)  
 [Newton Dynamics Integration](https://discourse.urho3d.io/t/newton-dynamics-integration/1596)  
+[Runtime-compiled C++ in Urho3D aka “Scripting in C++”](http://discourse.urho3d.io/t/runtime-compiled-c-in-urho3d-aka-scripting-in-c/318)  
 
 ### Modeling
 
@@ -107,7 +108,6 @@ Shipped Materials (TODO)
 
 [Configuring CodeLite for editing AS scripts](http://discourse.urho3d.io/t/configuring-codelite-for-editing-as-scripts/68)  
 [How do I make a script object in C++?](http://discourse.urho3d.io/t/how-do-i-make-a-script-object-in-c/97)  
-[Runtime-compiled C++ in Urho3D aka “Scripting in C++”](http://discourse.urho3d.io/t/runtime-compiled-c-in-urho3d-aka-scripting-in-c/318)  
 
 ### UI
 
