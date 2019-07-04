@@ -84,9 +84,7 @@ Shipped Materials (TODO)
 [Background scene loading thread](http://discourse.urho3d.io/t/background-scene-loading-thread/1394)  
 [How to best generate an in-game hud](http://discourse.urho3d.io/t/how-to-best-generate-an-in-game-hud/1684)  
 [Reflections](https://discourse.urho3d.io/t/simple-reflection/2312)  
-[Edddy - a block-based map editor written in C++](https://discourse.urho3d.io/t/building-construction-edddy-a-block-based-map-editor-written-in-c/2486)  
 [Cutting Holes in Terrain](https://discourse.urho3d.io/t/cutting-holes-in-the-terrain/3667)  
-[Terrain Editor - terrain with more capability](http://discourse.urho3d.io/t/terrain-editor/765)  
 [Vegetation in Urho3D](http://discourse.urho3d.io/t/vegetation-in-urho3d-how/850)  
 [Choosing collision masks/layers](http://discourse.urho3d.io/t/how-do-you-choose-collision-masks-layers-solved/957)  
 [Moire patterns and artifacts with directional lights](http://discourse.urho3d.io/t/moire-patterns-and-artifacts-with-directional-lights/1988)  
@@ -121,8 +119,15 @@ Shipped Materials (TODO)
 
 C#: https://github.com/xamarin/urho
 
+## Editors
+
+[Urho3D-Blender](https://github.com/reattiva/Urho3D-Blender)  
+[Blender 2.8 exporter with additional features](https://discourse.urho3d.io/t/blender-2-8-exporter-with-additonal-features-e-g-urho3d-materialnodes-and-components/5240)  
+[Edddy - a block-based map editor written in C++](https://discourse.urho3d.io/t/building-construction-edddy-a-block-based-map-editor-written-in-c/2486)  
+[Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
+[Terrain Editor - terrain with more capability](http://discourse.urho3d.io/t/terrain-editor/765)  
+
 ## Links
 
 [irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3d" on the freenode server.  
 [http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
-[Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
