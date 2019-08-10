@@ -123,7 +123,8 @@ C#: https://github.com/xamarin/urho
 
 [Urho3D-Blender](https://github.com/reattiva/Urho3D-Blender)  
 [Blender 2.8 exporter with additional features](https://discourse.urho3d.io/t/blender-2-8-exporter-with-additonal-features-e-g-urho3d-materialnodes-and-components/5240)  
-[Edddy - a block-based map editor written in C++](https://discourse.urho3d.io/t/building-construction-edddy-a-block-based-map-editor-written-in-c/2486)  
+[Edddy - A block-based map editor written in C++](https://discourse.urho3d.io/t/building-construction-edddy-a-block-based-map-editor-written-in-c/2486)  
+[ManaWarg - A versatile world builder for Urho3D](https://gitlab.com/luckeyproductions/manawarg)  [[forum thread](https://discourse.urho3d.io/t/manawarg/5403)]  
 [Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
 [Terrain Editor - terrain with more capability](http://discourse.urho3d.io/t/terrain-editor/765)  
 
