@@ -1,4 +1,4 @@
-<img src="https://urho3d.github.io/assets/images/logo.png" height="144">
+<img src="https://raw.githubusercontent.com/urho3d/Urho3D/master/bin/Data/Textures/FishBoneLogo.png">
 
 # Introduction
 Welcome to the **Urho3D** wiki!  
@@ -12,15 +12,12 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Getting started
 
-[Setting up Urho3D on Windows with Visual Studio](Setting-up-Urho3D-on-Windows-with-Visual-Studio)  
-[Setting up Urho3D on Windows with MinGW](Compiling-Urho3D-on-Windows)  
-[Setting up Urho3D on Linux](Getting-started-in-Linux)  
-[Setting up Urho3D on Android](Setting-up-Urho3D-on-Android)  
-[Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
-[First Project](First-Project)  
-[Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox)  
-[Urho3D Project Template](https://github.com/ArnisLielturks/Urho3D-Project-Template) [[forum thread]](https://discourse.urho3d.io/t/new-project-template/4428)  
-[Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer) [[updated]](https://discourse.urho3d.io/t/can-urho-sample-platformer-be-updated-for-1-7/4148)  
+* [Compiling Urho3D](Compiling-Urho3D)  
+* [Setting up an Urho3D Project (CMake)](Setting-up-a-Project-(CMake))  
+* [Project Wizards and Templates](Project-Wizards-and-Templates)
+* [First Project](First-Project)
+* [Urho3D Sample Platformer](https://github.com/damu/Urho-Sample-Platformer) [[updated]](https://discourse.urho3d.io/t/can-urho-sample-platformer-be-updated-for-1-7/4148)  
+* [Urho3D-Toolbox](https://github.com/rokups/Urho3D-Toolbox)
  
 ### Topics
 
