@@ -1,10 +1,8 @@
-# Compiling Urho3D on Windows with MinGW and Code::Blocks
-
 This is a quickstart and step by step version of http://urho3d.github.io/documentation/1.6/_building.html.  
 Sometimes there are alternative methods to do something, those are marked with  
 "Option 1: ... Option 2: ...".
 
-Since Urho 1.6 doesn't work on MinGW (https://github.com/urho3d/Urho3D/issues/1552) you have to get a newer version.  
+Urho 1.6 did not work on MinGW (https://github.com/urho3d/Urho3D/issues/1552) so you will need a later version.  
 This guide used Urho Git version 13ed7bbbb6f4e0d1e7db6b13223835b86b582757:  
 https://github.com/urho3d/Urho3D/tree/13ed7bbbb6f4e0d1e7db6b13223835b86b582757  
 Other software versions used when making this guide were: CMake 3.6.2, Code::Blocks 16.01 and MinGW64 6.2.0 on a Windows 10 64bit.
