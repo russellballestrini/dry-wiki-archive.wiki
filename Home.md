@@ -65,7 +65,6 @@ This is the official community effort in an attempt to provide a solid, expandin
 ### Modeling
 
 - [Blender Simple Lightmap Export](https://discourse.urho3d.io/t/blender-simple-lightmap-export/3065)  
-- [Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812)  
 - [Lightmapping using Blender](https://discourse.urho3d.io/t/lightmapping-using-blender/1038)  
 - [Exporting LODs with Blender](http://discourse.urho3d.io/t/how-to-exporting-lods-with-blender/2083)  
 - [Mesh Generator](https://discourse.urho3d.io/t/a-mesh-generator/2361)  
@@ -74,6 +73,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Scenes
 
+- [Urho3D Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812) - Radiosity baked GI and dynamic lightmap textures  
 - [Prefab system](http://discourse.urho3d.io/t/loading-prefabs/1418)  
 - [How to layer scenes](http://discourse.urho3d.io/t/how-to-layer-scenes/740)  
 - [Managing large scenes](http://discourse.urho3d.io/t/managing-large-scenes/1346)  
