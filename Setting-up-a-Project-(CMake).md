@@ -6,6 +6,7 @@ This tries to be a shorter and easier version of http://urho3d.github.io/documen
 
 * `CMake/`
 * `cmake_generic.bat` (or .sh for non windows)
+* '.bash_helpers' (on a Linux environment)
 
 1.2. Copy one or more of the other `cmake_*.bat` (Windows) or `cmake_*.sh` (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy `cmake_codeblocks.bat` / `cmake_codeblocks.sh`.
 
