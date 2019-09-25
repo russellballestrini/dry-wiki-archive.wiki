@@ -1,16 +1,19 @@
-This tries to be a shorter and easier version of http://urho3d.github.io/documentation/1.6/_using_library.html. 
+This tries to be a shorter and easier version of http://urho3d.github.io/documentation/1.7.1/_using_library.html. 
 
 ### 1. Copying and Creation of Needed Files
 
-1.1. Copy those files and folders from Urho
+#### 1.1. Copy required files and folders
+Copy those files and folders from Urho
 
 * `CMake/`
 * `cmake_generic.bat` (or .sh for non windows)
 * `.bash_helpers` (on a Linux environment)
 
-1.2. Copy one or more of the other `cmake_*.bat` (Windows) or `cmake_*.sh` (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy `cmake_codeblocks.bat` / `cmake_codeblocks.sh`.
+#### 1.2. Copy required build scripts
+Copy one or more of the other `cmake_*.bat` (Windows) or `cmake_*.sh` (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy `cmake_codeblocks.bat` / `cmake_codeblocks.sh`.
 
-1.3. Create a `bin` folder with a `CoreData` and a `Data` folder inside. You may want to copy both from Urho to get same basic materials.
+#### 1.3. Create folder structure
+Create a `bin` folder with a `CoreData` and a `Data` folder inside. You may want to copy both from Urho to get same basic materials.
 
 If your resources are located somewhere else on your system, then you can setup the following variable:
 
@@ -20,7 +23,8 @@ Both `Data` and `CoreData` folders shall then be in the path `/path/to/your/reso
 
 In such a case, there is no need to have a both `Data` and `CoreData` under your `bin` folder.
 
-1.4. Create a `CMakeLists.txt` and fill it with:
+#### 1.4. Create cmake build file
+Create a `CMakeLists.txt` and fill it with:
 
 ```
 # Set project name
@@ -62,7 +66,7 @@ Replace _SampleProject_ with your project name.
 
 Note that UrhoCommon used to be called "Urho3D-CMake-common".
 
-1.5. Create source files.
+#### 1.5. Create source files.
 
 CMake needs at least one _.cpp_ file to set the compiler and the uuuuuuuuuuulinker correctly.  
 Your folder could now look like:
@@ -89,6 +93,10 @@ The `define_source_files` macro (defined in the `UrhoCommon.cmake` file) takes t
 ### 2. Prepare Build
 
 This has to be done every time you add or remove source files or the project files created by CMake will not be able to build correctly.
+
+If you have installed your Urho3D copy into a non standard location, then you can help cmake finding it by setting the following variable:
+
+`URHO3D_HOME = /path/to/your/Urho3D/non/standard/path/`
 
 **Option 1:** use a terminal and use the CMake script to generate the project build files:
 
