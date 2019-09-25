@@ -11,9 +11,12 @@ This tries to be a shorter and easier version of http://urho3d.github.io/documen
 1.2. Copy one or more of the other `cmake_*.bat` (Windows) or `cmake_*.sh` (Unix/Linux) files from Urho, depending on the build system you want to use. If you are for example using Codeblocks copy `cmake_codeblocks.bat` / `cmake_codeblocks.sh`.
 
 1.3. Create a `bin` folder with a `CoreData` and a `Data` folder inside. You may want to copy both from Urho to get same basic materials.
+
 If your resources are located somewhere else on your system, then you can setup the following variable:
-'URHO3D_PREFIX_PATH=/path/to/your/resources/'
-In such a case, there is no need to have a both 'Data' and 'CoreData' under your 'bin' folder.
+`URHO3D_PREFIX_PATH=/path/to/your/resources/`
+In the path `/path/to/your/resources/` then you will have both `Data` and `CoreData` folders.
+
+In such a case, there is no need to have a both `Data` and `CoreData` under your `bin` folder.
 
 1.4. Create a `CMakeLists.txt` and fill it with:
 
