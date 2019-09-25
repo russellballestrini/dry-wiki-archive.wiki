@@ -16,7 +16,7 @@ If your resources are located somewhere else on your system, then you can setup 
 
 `URHO3D_PREFIX_PATH=/path/to/your/resources/`
 
-In the path `/path/to/your/resources/` then you will have both `Data` and `CoreData` folders.
+Both `Data` and `CoreData` folders shall then be in the path `/path/to/your/resources/`.
 
 In such a case, there is no need to have a both `Data` and `CoreData` under your `bin` folder.
 
@@ -58,18 +58,33 @@ define_source_files ()
 # Setup target with resource copying
 setup_main_executable ()
 ```
-Replace SampleProject with your project name.
+Replace _SampleProject_ with your project name.
 
 Note that UrhoCommon used to be called "Urho3D-CMake-common".
 
 1.5. Create source files.
 
-CMake needs at least one .cpp file to set the linker correctly.  
+CMake needs at least one _.cpp_ file to set the compiler and the uuuuuuuuuuulinker correctly.  
 Your folder could now look like:
 
 ![](http://i.imgur.com/axUhVXn.jpg)
 
 The Autoload folder may not be existing in the bin folder of your Urho because it's a rather new feature. Ressources in the Autoload folder are loaded when the application starts and not only when they are requested.
+
+You might want to put your source code in a dedicated folder like `src` for example. In such a case, then you need to tell cmake to look at this folder to find your source files by completing the `CMakeLists.txt` file like this:
+
+```
+...
+include (UrhoCommon)
+
+file (GLOB SRC_CPP_FILES src/*.cpp)
+file (GLOB SRC_H_FILES src/*.h)
+define_source_files (GROUP EXTRA_CPP_FILES ${SRC_CPP_FILES} EXTRA_H_FILES ${SRC_H_FILES})
+...
+```
+The `define_source_files` macro (defined in the `UrhoCommon.cmake` file) takes two extra parameters that are useful to pass additional files:
+* `EXTRA_CPP_FILES`
+* `EXTRA_H_FILES`
 
 ### 2. Prepare Build
 
