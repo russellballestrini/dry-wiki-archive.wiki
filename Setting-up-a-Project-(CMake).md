@@ -3,7 +3,7 @@ This tries to be a shorter and easier version of http://urho3d.github.io/documen
 ### 1. Copying and Creation of Needed Files
 
 #### 1.1. Copy required files and folders
-Create a new folder which will be your project folder.
+Create a new empty folder which will be your project folder.
 
 Then, copy those files and folders from Urho3D engine source tree:
 
