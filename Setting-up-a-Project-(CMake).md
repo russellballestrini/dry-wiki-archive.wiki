@@ -5,7 +5,7 @@ This tries to be a shorter and easier version of http://urho3d.github.io/documen
 #### 1.1. Copy required files and folders
 Create a new empty folder which will be your project folder.
 
-Then, copy those files and folders from Urho3D engine source tree:
+Then, in that folder, copy the files and folders listed below from the Urho3D engine source tree:
 
 * `CMake/`
 * `cmake_generic.bat` (or .sh for non windows)
