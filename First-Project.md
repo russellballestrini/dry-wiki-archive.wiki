@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/Kxspa6e.jpg)
 
-This example expands the application framework example found on http://urho3d.github.io/documentation/1.6/_main_loop.html. Various things like model loading, camera movement, lights, a skybox and a GUI window with debug text have been added to get an overview of such basic things.
+This example expands the application framework example found on http://urho3d.github.io/documentation/1.7.1/_main_loop.html. Various things like model loading, camera movement, lights, a skybox and a GUI window with debug text have been added to get an overview of such basic things.
 
 ```C++
 #include <string>
@@ -34,6 +34,9 @@ This example expands the application framework example found on http://urho3d.gi
 #include <Urho3D/Graphics/StaticModel.h>
 #include <Urho3D/Graphics/Material.h>
 #include <Urho3D/Graphics/Skybox.h>
+
+// Alternatively, you can replace all above Urho3D include statements by the single following one:
+// #include <Urho3D/Urho3DAll.h>
 
 using namespace Urho3D;
 /**
