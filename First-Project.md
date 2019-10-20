@@ -421,10 +421,10 @@ When you move a node along its X-Axis, this movement may be completely different
 
 Nodes can have names and can be found by searching for these names. 
 
-`// Create the parent node as a scene child
-`SharedPtr<Node> parent = scene_->CreateChild("Main Scene");
-`// Create a note as a child of the 'parent' node with a name specified
-`SharedPtr<Node> child = parent->CreateChild("Child");`
-`...`
-`// Retrieve the child node pointer by searching it with its name`
-`Node* dummy = parent->GetChild("Child");`
+> // Create the parent node as a scene child
+> SharedPtr<Node> parent = scene_->CreateChild("Main Scene");
+> // Create a note as a child of the 'parent' node with a name specified
+> SharedPtr<Node> child = parent->CreateChild("Child");
+> ...
+> // Retrieve the child node pointer by searching it with its name
+> Node* dummy = parent->GetChild("Child");
