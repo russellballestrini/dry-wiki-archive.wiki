@@ -74,12 +74,20 @@ public:
     virtual void Setup()
     {
         // These parameters should be self-explanatory.
-        // See http://urho3d.github.io/documentation/1.5/_main_loop.html
+        // See http://urho3d.github.io/documentation/1.7/_main_loop.html
         // for a more complete list.
-        engineParameters_["FullScreen"]=false;
-        engineParameters_["WindowWidth"]=1280;
-        engineParameters_["WindowHeight"]=720;
-        engineParameters_["WindowResizable"]=true;
+        #ifdef __DEBUG__ // Symbol '__DEBUG__' is usually defined when running cmake tool
+        engineParameters_[EP_FULL_SCREEN]=false;  // (Urho3D::)EP_FULL_SCREEN = "Fullscreen"
+        engineParameters_[EP_WINDOW_RESIZABLE]=true;
+        #else
+        engineParameters_[EP_FULL_SCREEN] = true;  // If we compile for release, then we can display in fullscreen
+        #endif
+
+        // Configuration not depending whether we compile for debug or release.
+        engineParameters_[EP_WINDOW_WIDTH]=1280;
+        engineParameters_[EP_WINDOW_HEIGHT]=720;
+
+        // All 'EP_' constants are defined in ${URHO3D_INSTALL}/include/Urho3D/Engine/EngineDefs.h file
     }
 
     /**
@@ -92,7 +100,7 @@ public:
     {
         // We will be needing to load resources.
         // All the resources used in this example comes with Urho3D.
-        // If the engine can't find them, check the ResourcePrefixPath (see http://urho3d.github.io/documentation/1.5/_main_loop.html).
+        // If the engine can't find them, check the ResourcePrefixPath (see http://urho3d.github.io/documentation/1.7/_main_loop.html).
         ResourceCache* cache=GetSubsystem<ResourceCache>();
 
         // Let's use the default style that comes with Urho3D.
@@ -109,6 +117,7 @@ public:
         text_->SetHorizontalAlignment(HA_CENTER);
         text_->SetVerticalAlignment(VA_TOP);
         GetSubsystem<UI>()->GetRoot()->AddChild(text_);
+
         // Add a button, just as an interactive UI sample.
         Button* button=new Button(context_);
         // Note, must be part of the UI system before SetSize calls!
