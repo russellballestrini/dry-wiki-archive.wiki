@@ -51,10 +51,8 @@ Then, we can create the listener.
 Once a listener has been created, we need to tell the audio system that the listener is going to hear sounds coming from the 3D source.
 
 ```C++
-    // Get a pointer to the Audio subsystem.
-    Audio *audio_subsys = GetSubsystem<Audio>();
     // Set the listener for that audio subsystem
-    audio_subsys->SetListener(listener);
+    GetSubsystem<Audio>()->SetListener(listener);
 ```
 
 Do not forget to play the sound, or you will hear nothing !
