@@ -1,0 +1,1 @@
+Please add a variable to compile support to directX9 without Shader Model 2 and add fix 32bit version not compile.
