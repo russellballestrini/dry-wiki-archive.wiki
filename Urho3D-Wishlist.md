@@ -54,5 +54,6 @@ I think Ogre can use encrypted ZIP-archives to load resources.
 
 Possibles candidates for hardware acceleration in PC without good graphic card is the SwiftShader project.
 https://github.com/google/swiftshader
++ Sure that this lib result in performance lost. So add a build variant that make no usage of Shader Models higher than 1. 
 
 Compilation for 32bit system has compilation errors related to code target characteristics platform/architecture.
