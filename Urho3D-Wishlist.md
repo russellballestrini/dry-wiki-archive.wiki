@@ -50,7 +50,7 @@ http://discourse.urho3d.io/t/protecting-assets-as-license-requirement/1742
 
 I think Ogre can use encrypted ZIP-archives to load resources.
 
-### Support to 32 bit system and graphic card without support to hardware acceleration.
+### Support to 32 bit system and old graphic card without support to hardware acceleration or new resources.
 
 Possibles candidates for hardware acceleration in PC without good graphic card is the SwiftShader project.
 https://github.com/google/swiftshader
