@@ -41,11 +41,18 @@ http://casual-effects.blogspot.de/2014/08/screen-space-ray-tracing.html
 Paper: http://www.frostbite.com/2015/08/stochastic-screen-space-reflections/  
 Video: http://www.frostbite.com/wp-content/uploads/2015/08/Stochastic-Screen-Space-Reflections.mp4  
 
-### Encrypted Ressources
+### Encrypted Resources
 
-There is a demand for some kind of ressource encryption:
+There is a demand for some kind of resource encryption:
 http://discourse.urho3d.io/t/licensed-assets-protection/855/5
 
 http://discourse.urho3d.io/t/protecting-assets-as-license-requirement/1742
 
-I think Ogre can use encrypted ZIP-archives to load ressources.
+I think Ogre can use encrypted ZIP-archives to load resources.
+
+### Support to 32 bit system and graphic card without support to hardware acceleration.
+
+Possibles candidates for hardware acceleration in PC without good graphic card is the SwiftShader project.
+https://github.com/google/swiftshader
+
+Compilation for 32bit system has compilation errors related to code target characteristics platform/architecture.
