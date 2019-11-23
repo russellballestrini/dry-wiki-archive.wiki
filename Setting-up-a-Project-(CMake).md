@@ -70,7 +70,7 @@ Note that UrhoCommon used to be called "Urho3D-CMake-common".
 
 #### 1.5. Create source files.
 
-CMake needs at least one _.cpp_ file to set the compiler and the uuuuuuuuuuulinker correctly.  
+CMake needs at least one _.cpp_ file to set the compiler and the linker correctly.  
 Your folder could now look like:
 
 ![](http://i.imgur.com/axUhVXn.jpg)
