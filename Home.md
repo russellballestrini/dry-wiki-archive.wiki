@@ -44,7 +44,6 @@ This is the official community effort in an attempt to provide a solid, expandin
 - [Changing Engine Parameters before and while running](Engine-Parameters)  
 - Shipped Materials (TODO)  
 - [Texture Animation and Texture Atlases via UV changes](Texture-Animation-and-Texture-Atlases-via-UV-changes)  
-- [Inverse Kinematics](Inverse-Kinematics)  
 - [How to add component to UIElement](https://github.com/urho3d/Urho3D/wiki/How-to-add-component-to-UIElement)  
 - [Import Mixamo 3D model to Urho3D (UrhoTournament)](https://github.com/fredakilla/UrhoTournament/wiki/Import-mixamo-3D-model-to-Urho3D)  
 
@@ -52,6 +51,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### General
 
+- [Behavior Tree for Urho3D](https://discourse.urho3d.io/t/behavior-tree-for-urho3d/2947)  
 - [Urho3D CodeBlocks Wizard](https://discourse.urho3d.io/t/urho3d-codeblocks-wizard/1379)  
 - [Client-side prediction subsystem](https://discourse.urho3d.io/t/client-side-prediction-subsystem/941)  
 - [Character Controller](http://discourse.urho3d.io/t/character-controller/1468) - [FPS Controller by hdunderscore](https://github.com/hdunderscore/Urho3D-FPS-Controller)  
@@ -73,6 +73,8 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Scenes
 
+- [Kinematic character controller](https://discourse.urho3d.io/t/plaforming-with-kinematic-character-controller/5685)  
+- [Another kinematic character controller](https://discourse.urho3d.io/t/kinematic-character-controllers/3555)  
 - [Urho3D Lightmap Generator](https://discourse.urho3d.io/t/urho3d-lightmap-generator/3812) - Radiosity baked GI and dynamic lightmap textures  
 - [Prefab system](http://discourse.urho3d.io/t/loading-prefabs/1418)  
 - [How to layer scenes](http://discourse.urho3d.io/t/how-to-layer-scenes/740)  
