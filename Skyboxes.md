@@ -1,8 +1,8 @@
-Urho3D has a special models called [Skybox](http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_skybox.html). These objects are rendered behind normal models and are used to create backgrounds. They are also moved with the camera so that they appear to be not moving.
+Urho3D uses the model component [``Skybox``](http://urho3d.github.io/documentation/1.5/class_urho3_d_1_1_skybox.html) to add backgrounds to a scene. It renders behind other models and moves with the camera to appear static.
 
 ![](http://i.imgur.com/p5EET8C.jpg)
 
-Loading a model as a Skybox:
+To load a model as a Skybox:
 ```C++
 skyNode=scene_->CreateChild("Sky");
 Skybox* skybox=skyNode->CreateComponent<Skybox>();
