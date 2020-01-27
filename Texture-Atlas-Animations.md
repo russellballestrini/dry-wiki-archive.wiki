@@ -1,5 +1,3 @@
-# Animating Textures
-
 There are two common ways to achieve texture animations in Urho3D. Most of these revolve around a Texture Atlas and UV manipulation, they are similar in concept to a `Sprite2D`'s Sprite Sheet.
 
 ## Generic Workflow
