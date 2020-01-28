@@ -1,16 +1,56 @@
-Materials describe how to render geometries and 3D entities. [A separate class is used to handle materials.](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html) Materials are loaded on startup, using a [Resource cache](https://urho3d.github.io/documentation/HEAD/_resources.html), from the folder which is defined in engine parameter ResourcePrefixPath ( see [First Project](https://github.com/urho3d/Urho3D/wiki/First-Project), it is commonly a Data/ folder in your build folder).
+[`Materials`](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html) describe how to render geometries and 3D entities. They are loaded on startup using a [`ResourceCache`](https://urho3d.github.io/documentation/HEAD/_resources.html) from the `ResourcePrefixPath` (`Data/` by default ).
 
-There are two ways to define materials: in XML file or manually.
+For setting up `ResourcePrefixPath` read [Setting up your First Project](https://github.com/urho3d/Urho3D/wiki/First-Project).
 
-### Define material in XML file.
+Urho3D features three ways to define materials: as an XML file, a JSON file or programmatically.
 
-As seen from examples, which are shipped with engine (taking a Stone material), material definition may include such files:
+### Defining materials as a XML file
 
-- a common file **Data\Materials\Stone.xml**
-- texture **Data\Textures\StoneNormal.dds** and **Data\Textures\StoneDiffuse.dds**
-- A material uses render techniques, which are common for many other materials (here we have **CoreData\Techniques\Diff.xml** and **CoreData\Techniques\DiffNormal.xml**)
+A basic XML material definition is as follows:
 
-### Define material manually
+```xml
+<material>
+    <technique name="Diff.xml" />
+    <parameter name="MatDiffColor" value="0.5 0.5 0.5 0.5" />
+    <texture unit="diffuse" name="texture.png" />
+</material>
+```
 
-A ResourceCache may load material manually, by using [AddManualResource method](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_resource_cache.html#ae277181563b9fd28edec13c109fc8b98)
-which accepts a pointer to Resource. A [Material](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html#details) is a subclass of resource, so we may pass it here too.
+In this sample code we use the following tags:
+
+* `<technique>` refers to the material’s render technique, which might be shared by other materials.
+
+* `<parameter>` refers to one of the material’s parameters, to be passed to the underlying shader.
+
+* `<texture>` refers to the image bound to this material.
+* Other tags can be found inside the [`Materials`](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html) documentation
+
+You can also find more XML materials and techniques in the [Urho3D repository](https://github.com/urho3d/Urho3D/tree/master/bin/Data/Materials) and the [Urho3D forums](https://discourse.urho3d.io/c/showcase/code-exchange/).
+
+### Defining materials as a JSON file
+
+TODO: Read the JSON parsing code and write a basic JSON material.
+
+```json
+{
+  "techniques" : ["Diff.xml"],
+  "textures" : ["texture.png"],
+  "shaderParameters" : [
+  ],
+}
+```
+
+
+
+### Defining materials programmatically
+
+TODO: Code sample for this.
+
+A ResourceCache may load material manually, by using the [`AddManualResource`](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_resource_cache.html#ae277181563b9fd28edec13c109fc8b98) method
+which accepts a pointer to Resource. A [`Material`](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html#details) is a subclass of resource, so we may pass it here too.
+
+
+
+### Further Reading
+
+If you’d like to know how Urho3D loads XML and JSON files, take a look at the [XML Load](https://github.com/urho3d/Urho3D/blob/master/Source/Urho3D/Graphics/Material.cpp#L397) and [JSON Load](https://github.com/urho3d/Urho3D/blob/master/Source/Urho3D/Graphics/Material.cpp#L548) functions.
