@@ -50,6 +50,44 @@ A ResourceCache may load material manually, by using the [`AddManualResource`](h
 which accepts a pointer to Resource. A [`Material`](https://urho3d.github.io/documentation/HEAD/class_urho3_d_1_1_material.html#details) is a subclass of resource, so we may pass it here too.
 
 
+### Default Values
+
+Materials (like most things in Urho3D) have default values associated with their parameters. The default values for a material (at least as of September 7, 2019) are
+
+```xml
+<?xml version="1.0"?>
+<material>
+	<technique name="Techniques/NoTexture.xml" quality="0" loddistance="0" />
+	<parameter name="UOffset" value="1 0 0 0" />
+	<parameter name="VOffset" value="0 1 0 0" />
+	<parameter name="MatDiffColor" value="1 1 1 1" />
+	<parameter name="MatEmissiveColor" value="0 0 0" />
+	<parameter name="MatEnvMapColor" value="1 1 1" />
+	<parameter name="MatSpecColor" value="0 0 0 1" />
+	<parameter name="Roughness" value="0.5" />
+	<parameter name="Metallic" value="0" />
+	<cull value="ccw" />
+	<shadowcull value="ccw" />
+	<fill value="solid" />
+	<depthbias constant="0" slopescaled="0" />
+	<alphatocoverage enable="false" />
+	<lineantialias enable="false" />
+	<renderorder value="128" />
+	<occlusion enable="true" />
+</material>
+```
+
+To find values if you have modified the engine or the like, a simple script such as this will work well:
+```
+// CreateDefaultMaterial.as
+void Start()
+{
+Material@ mat = Material();
+mat.Save("DefaultMat.xml");
+Print("Saved default material to DefaultMat.xml");
+engine.Exit();
+}
+```
 
 ### Further Reading
 
