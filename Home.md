@@ -31,6 +31,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 - Sound (TODO)  
 - [XML](Working-with-XML-data)  
 - Shaders (TODO)
+- [Command Line Options](Command-Line-Options)
 
 ## HowTos
 
