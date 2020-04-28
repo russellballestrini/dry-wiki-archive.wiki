@@ -1,0 +1,98 @@
+The Urho3D engine behavior can be modified by using command line options which are automatically available through the engine itself.
+For the curious ones, the source file that process the "default" command line options is here:
+
+`~/Urho3D/Engine/Engine.cpp`
+
+in the `"Engine::ParseParameters(…)"` method.
+
+Such command line options when indicated take precedence over any other behavior that is programmatically written in your application. For example, if you set up a window width of 640 pixel in your app, then you can modify that behavior by indicating `-x 800` to actually have a 800 pixel width window.
+
+A command line option is indicated like any other regular option. Here is an example:
+
+`# YourUrho3DApp -x 800 -y 420 -headless -monitor 2`
+
+That Wiki page provides the list of available command line options with their meaning in the list below…
+
+* headless
+: TBD
+* nolimit
+: do not limit the number of frames per second
+* flushgpu
+: TBD
+* gl2
+: force OpenGL2
+* landscape
+: force landscape shape
+* portrait
+: force portrait shape
+* nosound
+: do not use the sound system
+* noip
+: TBD
+* mono
+: do not use stereo sound
+* prepass
+: TBD
+* deferred
+: TBD
+* renderpath
+: set a particular renderpath
+* noshadows
+: do not cast shadows
+* lgshadows
+: TBD
+* nothreads
+: TBD
+* v
+: enable vertical synchronization
+* t
+: enable triple buffer usage
+* w
+: fullscreen
+* borderless
+: borderless window
+* lowdpi
+: force low dot per inch screen resolution
+* s
+: force window to be resizeable either it is disabled in your app
+* q
+: quiet logs
+* log
+: set the log level
+* x
+: set window width
+* y
+: set window height
+* monitor
+: set monitor to use for display (in case you have several displays)
+* hz
+: set refresh rate
+* m
+: TBD
+* b
+: TBD
+* r
+: set sound mix rate
+* pp
+: set the prefix path (to locate resource and assets files)
+* p
+: TBD
+* pf
+: TBD
+* ap
+: TBD
+* ds
+: TBD
+* mq
+: TBD
+* tq
+: set texture quality
+* tf
+: TBD
+* af
+: TBD
+* touch
+: emulate a touchscreen
+
+The "TBD" stands for "To Be Defined". 
+
