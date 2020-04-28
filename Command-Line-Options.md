@@ -13,7 +13,9 @@ A command line option is indicated like any other regular option. Here is an exa
 
 That example shows you how to activate options that are defined by the engine. Of course, you can define your own options but in such a case, your options must not be confused with the engine default ones.
 
-That Wiki page provides the list of available command line options with their meaning in the list below…
+That Wiki page provides the list of available command line options with their meaning in the list below. As you can see, some of them are TBD (To Be Defined) since their behavior is not fully understood at the time that page is being written. They will be hopefully solved, or maybe if someone reading this page can give some more details, this will be welcome.
+
+Here are the engine default options…
 
 * headless
 : TBD
