@@ -71,29 +71,29 @@ Here are the engine default options…
 : set monitor to use for display (in case you have several displays)
 * hz
 : set refresh rate
-* m
+* m (multi-sample)
 : TBD
-* b
+* b (sound buffer)
 : TBD
-* r
+* r (sound mix rate)
 : set sound mix rate
-* pp
+* pp (resource prefix paths)
 : set the prefix path (to locate resource and assets files)
-* p
+* p (resource paths)
 : TBD
-* pf
+* pf (resource packages)
 : TBD
-* ap
+* ap (autoload paths)
 : TBD
-* ds
+* ds (dump shaders)
 : TBD
-* mq
+* mq (material quality)
 : TBD
-* tq
+* tq (texture quality)
 : set texture quality
-* tf
+* tf (texture filter mode)
 : TBD
-* af
+* af (anisotropic texture filter mode)
 : TBD
 * touch
 : emulate a touchscreen
