@@ -11,6 +11,8 @@ A command line option is indicated like any other regular option. Here is an exa
 
 `# YourUrho3DApp -x 800 -y 420 -headless -monitor 2`
 
+That example shows you how to activate options that are defined by the engine. Of course, you can define your own options but in such a case, your options must not be confused with the engine default ones.
+
 That Wiki page provides the list of available command line options with their meaning in the list below…
 
 * headless
