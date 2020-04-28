@@ -1,5 +1,5 @@
 The Urho3D engine behavior can be modified by using command line options which are automatically available through the engine itself.
-For the curious ones, the source file that process the "default" command line options is here:
+For the curious ones, the source file that processes the "default" command line options is here:
 
 `~/Urho3D/Engine/Engine.cpp`
 
