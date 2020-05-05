@@ -18,7 +18,7 @@ That Wiki page provides the list of available command line options with their me
 Here are the engine default options…
 
 * headless
-: TBD
+: no display is available meaning there are no graphic outputs
 * nolimit
 : do not limit the number of frames per second
 * flushgpu
@@ -34,7 +34,7 @@ Here are the engine default options…
 * noip
 : TBD
 * mono
-: do not use stereo sound
+: do not use stereo sound, use mono instead
 * prepass
 : TBD
 * deferred
@@ -80,7 +80,7 @@ Here are the engine default options…
 * pp (resource prefix paths)
 : set the prefix path (to locate resource and assets files)
 * p (resource paths)
-: TBD
+: set paths to access resources and assets
 * pf (resource packages)
 : TBD
 * ap (autoload paths)
