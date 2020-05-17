@@ -58,6 +58,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 - [Client-side prediction subsystem](https://discourse.urho3d.io/t/client-side-prediction-subsystem/941)  
 - [Character Controller](http://discourse.urho3d.io/t/character-controller/1468) - [FPS Controller by hdunderscore](https://github.com/hdunderscore/Urho3D-FPS-Controller)  
 - [Oculus Rift support (renderer and input)](http://discourse.urho3d.io/t/oculus-rift-support-renderer-and-input/974)  
+- [Mumble voice chat integration](https://discourse.urho3d.io/t/mumble-voice-chat-integration-for-urho3d/4731)  
 - [openWorld - working implementations of SSR and vegetation impostors](https://discourse.urho3d.io/t/openworld-working-implementation-of-ssr-and-vegetation-impostors/6157)  
 - [A more advanced INI parser](http://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449)  
 - [Raycast, getting face information from](https://discourse.urho3d.io/t/how-can-i-get-the-face-info-from-a-raycast/4118)  
