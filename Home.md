@@ -99,6 +99,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ### Materials/Shaders
 
+- [Parallax occlusion](https://discourse.urho3d.io/t/parallax-occlusion/6187)  
 - [Basic Material Effects For Rendering](https://discourse.urho3d.io/t/basic-material-effects-for-rendering/2953)  
 - [Models dissolving like Doom 3](http://discourse.urho3d.io/t/models-dissolving-like-doom-3/1625)  
 - [Outline v2](http://discourse.urho3d.io/t/outline-v2/1766)  
