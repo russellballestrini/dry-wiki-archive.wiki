@@ -124,7 +124,7 @@ This is the official community effort in an attempt to provide a solid, expandin
 ## Editors
 
 - [Blender 2.8 exporter with additional features](https://discourse.urho3d.io/t/blender-2-8-exporter-with-additonal-features-e-g-urho3d-materialnodes-and-components/5240), [Dev-Workflow used in GGJ2020](https://discourse.urho3d.io/t/dev-workflow-urho3d-blender-used-in-ggj2020/5883)  
-- [Urho3D-Blender](https://github.com/reattiva/Urho3D-Blender)  
+- [Urho3D-Blender](https://github.com/reattiva/Urho3D-Blender)  (up to 2.79b)
 - [Edddy - A block-based map editor written in C++](https://discourse.urho3d.io/t/building-construction-edddy-a-block-based-map-editor-written-in-c/2486)  
 - [ManaWarg - A versatile world builder for Urho3D](https://gitlab.com/luckeyproductions/manawarg)  [[forum thread](https://discourse.urho3d.io/t/manawarg/5403)]  
 - [Free Terrain Editors](http://discourse.urho3d.io/t/free-terrain-editors/1790)  
