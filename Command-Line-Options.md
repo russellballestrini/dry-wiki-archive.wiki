@@ -58,8 +58,8 @@ Here are the engine default options…
 : enable vertical synchronization
 * t
 : enable triple buffer usage
-* w
-: fullscreen
+* fullscreen
+: enable fullscreen
 * borderless
 : borderless window
 * lowdpi
