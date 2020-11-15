@@ -1,4 +1,4 @@
-<https://urho3d.github.io/documentation/HEAD/_running.html>
+Pls read this <https://urho3d.github.io/documentation/HEAD/_running.html> and delete the page
 
 The Urho3D engine behavior can be modified by using command line options which are automatically available through the engine itself.
 For the curious ones, the source file that processes the "default" command line options is here:
