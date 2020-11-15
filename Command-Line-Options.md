@@ -75,7 +75,7 @@ Here are the engine default options…
 * y
 : set window height
 * monitor
-: set monitor to use for display (in case you have several displays)
+: set monitor to use for display in case you have several displays (only valid when displaying in fullscreen)
 * hz
 : set refresh rate
 * m (multi-sample)
