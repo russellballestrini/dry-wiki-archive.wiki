@@ -5,7 +5,14 @@ For the curious ones, the source file that processes the "default" command line 
 
 in the `"Engine::ParseParameters(…)"` method.
 
-Such command line options when indicated take precedence over any other behavior that is programmatically written in your application. For example, if you set up a window width of 640 pixel in your app, then you can modify that behavior by indicating `-x 800` to actually have a 800 pixel width window.
+Such command line options when indicated take precedence over the default values initialized within the engine at startup. However, any other behavior that is programmatically written in your application will then take precedence at the end over the command line parameters. 
+
+Consequently, the order of precedence is the following:
+1. engine default values
+2. command line parameters
+3. parameters set inside your application
+
+For example, if you want to set up a window width of 640 pixel, then you can modify that behavior by indicating `-x 800` to actually have a 800 pixel width window.
 
 A command line option is indicated like any other regular option. Here is an example:
 
