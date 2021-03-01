@@ -18,6 +18,8 @@ For more extensive information on the building process see the [documentation](h
 
 After Urho3D has been compiled you can run its samples - which should now be located in `Urho3D/bin/` - and use it as a library. The library file is created in the `Urho3D/lib/` folder.
 
+`Note:` If you execute the `cmake .` or your IDE execute the cmake operation(like CLion), then it tips you some err(like failed to initialise SDL subsystem), you should install some deps (like libasound2-dev libpulse-dev), the important is : [`After you installed these libs, delete the cmake generated folder then reconfigure and regenerate.` ](https://github.com/urho3d/Urho3D/issues/2788)
+
 -----
 
 Depending on your IDE of choice you can now use one of the community-provided wizards below to create your first Urho3D project or continue reading on the wiki about how to create your [first project](https://github.com/urho3d/Urho3D/wiki/First-Project).  
