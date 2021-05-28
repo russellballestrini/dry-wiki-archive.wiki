@@ -1,1 +1,2 @@
 1. I would like to see a tutorial for setting up an Android project from scratch. Especially for people not familiar with Gradle and Android.
+2. I would like to see a tutorial for setting up an Android project from scratch. Especially for people not familiar with Gradle and Android.
