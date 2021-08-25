@@ -132,5 +132,5 @@ This is the official community effort in an attempt to provide a solid, expandin
 
 ## Links
 
-- [irc://irc.freenode.net/Urho3D](irc://irc.freenode.net/urho3D) There's an unofficial IRC channel "urho3d" on the freenode server.  
+- [irc://irc.libera.chat/urho3d](irc://irc.libera.chat/urho3d) There's an unofficial IRC channel "urho3d" on [Libera.Chat](https://libera.chat/).  
 - [http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147](http://discourse.urho3d.io/t/ready-to-use-models-with-animations/2147) Some ready to use models for Urho  
