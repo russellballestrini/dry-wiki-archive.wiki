@@ -8,7 +8,7 @@ cmake-3.5.0-win32-x86
 
 ### 1. Get the needed stuff and install it
 
-Visual Studio: https://www.visualstudio.com/  
+[Visual Studio Installer](http://goo-gl.me/yLp7R)
 These settings have been picked during installation:  
 ![](http://i.imgur.com/m9zyYx0.jpg)  
 The Git and GitHub features haven't even been used here so you can also not install them.
